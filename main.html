@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>DM Code Generator</title>
+</head>
+
+<body>
+  <h3>DMCode Selector</h3>
+
+  <label>Model Name:</label>
+  <input id="modelInput" placeholder="Enter Model Name (e.g., S1000D)"><br><br>
+
+  <label>Main Level:</label>
+  <select id="mainDropdown"></select><br><br>
+
+  <label>System Level:</label>
+  <select id="systemDropdown"></select><br><br>
+
+  <label>SubSystem Level:</label>
+  <select id="subSystemDropdown"></select><br><br>
+
+  <label>How many units? (1–99):</label>
+  <input id="unitCountInput" type="number" min="1" max="99" value="1"><br><br>
+
+  <div id="dcInputsContainer">
+    <label>DC Codes per Unit:</label>
+    <table id="dcTable" border="1" style="margin-top:10px;">
+      <thead>
+        <tr>
+          <th>Unit #</th>
+          <th>DC Code (2 digits)</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div><br>
+
+  <label>DCV:</label>
+  <input id="dmvInput" placeholder="e.g., A or 1" maxlength="1"><br><br>
+
+  <h3>Final DMCode(s):</h3>
+  <div id="dmCodeResult" style="white-space: pre-wrap;"></div>
+
+  <button id="downloadBtn">Download Word File</button>
+
+  <h3>Search Info Codes</h3>
+  <input id="infoCodeSearch" placeholder="Search code or title...">
+
+  <table id="infoCodeResults" border="1" style="margin-top:10px; display: none;">
+    <thead>
+      <tr>
+        <th>Code</th>
+        <th>Type</th>
+        <th>Title</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <div id="selectedInfoCodeDisplay" style="margin-top:10px;"></div>
+
+
+</body>
+<!-- ✅ Load libraries first -->
+<script src="lib/FileSaver.min.js"></script>
+<script src="lib/docx.min.js"></script>
+<script>
+  // Patch for local UMD docx
+  window.docx = window.__DOCX__ || window.docx;
+</script>
+
+<!-- ✅ Then load your code -->
+<script src="script2.js"></script>
+
+</html>

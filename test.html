@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Searchable Systems Breakdown</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 20px;
+            background-color: #f4f7f6;
+        }
+
+        /* --- Search Bar Styles --- */
+        .search-container {
+            position: sticky;
+            top: 0;
+            background-color: #f4f7f6;
+            padding: 15px 0;
+            z-index: 10;
+        }
+        #search-input {
+            width: 100%;
+            padding: 15px;
+            font-size: 18px;
+            border-radius: 8px;
+            border: 2px solid #ddd;
+            box-sizing: border-box; /* Ensures padding doesn't affect width */
+        }
+        #search-input:focus {
+            border-color: #3498db;
+            outline: none;
+        }
+
+        /* --- Results Area Styles --- */
+        #results-container {
+            margin-top: 20px;
+        }
+        .info-message {
+            text-align: center;
+            color: #777;
+            font-size: 1.2em;
+            padding: 40px;
+            background-color: #fff;
+            border-radius: 8px;
+        }
+        .error-message {
+            color: #c0392b;
+            background-color: #fbeae5;
+            border: 1px solid #c0392b;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        /* --- Result Item Styles --- */
+        h1 {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 40px;
+        }
+        h2 {
+            background-color: #ecf0f1;
+            color: #2c3e50;
+            padding: 10px;
+            border-left: 5px solid #3498db;
+            margin-top: 30px;
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 20px;
+        }
+        li {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            padding: 12px;
+            margin-bottom: 8px;
+            border-radius: 4px;
+        }
+        li strong {
+            color: #2980b9;
+            display: block; /* Puts title on its own line */
+            margin-bottom: 5px;
+        }
+        .highlight {
+            background-color: #f1c40f;
+            color: #333;
+            border-radius: 3px;
+            padding: 0 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="search-container">
+        <input type="search" id="search-input" placeholder="Search systems, subsystems, definitions...">
+    </header>
+
+    <main id="results-container">
+        <div class="info-message">Loading data...</div>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const searchInput = document.getElementById('search-input');
+            const resultsContainer = document.getElementById('results-container');
+            let allSystemsData = []; // To store the fetched data
+            let debounceTimer;
+
+            /**
+             * Fetches the JSON data from the file.
+             */
+            async function loadData() {
+                try {
+                    const response = await fetch('gsv.json');
+                    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+                    allSystemsData = await response.json();
+                    resultsContainer.innerHTML = `<div class="info-message">Start typing above to search the systems.</div>`;
+                } catch (error) {
+                    console.error("Error loading JSON data:", error);
+                    resultsContainer.innerHTML = `<div class="error-message"><strong>Error:</strong> Could not load data from <code>gsv.json</code>. Please check the file exists and is valid.</div>`;
+                }
+            }
+
+            /**
+             * Renders the search results on the page.
+             * @param {Array} results - The filtered array of systems to display.
+             * @param {string} query - The search query string for highlighting.
+             */
+            function renderResults(results, query) {
+                // Clear previous results
+                resultsContainer.innerHTML = '';
+
+                if (results.length === 0) {
+                    resultsContainer.innerHTML = `<div class="info-message">No results found for "${query}"</div>`;
+                    return;
+                }
+                
+                const queryRegex = new RegExp(query.replace(/[-/\\^$*+?.()|[\]{}]/g, '\\$&'), 'gi');
+
+                function highlight(text) {
+                    if (!query || !text) return text;
+                    return text.replace(queryRegex, match => `<span class="highlight">${match}</span>`);
+                }
+
+                results.forEach(system => {
+                    const systemBlock = document.createElement('div');
+                    
+                    const systemHeader = document.createElement('h1');
+                    systemHeader.innerHTML = highlight(`${system.system_letter} - ${system.system_title}`);
+                    systemBlock.appendChild(systemHeader);
+
+                    system.subsystems.forEach(subsystem => {
+                        const subsystemHeader = document.createElement('h2');
+                        subsystemHeader.innerHTML = highlight(`${subsystem.system_code} - ${subsystem.title}`);
+                        systemBlock.appendChild(subsystemHeader);
+
+                        const list = document.createElement('ul');
+                        subsystem.sub_subsystems.forEach(detail => {
+                            const listItem = document.createElement('li');
+                            const titleHTML = highlight(`${detail.subsystem_code} - ${detail.title}`);
+                            const definitionText = detail.definition || detail.description || 'No definition provided.';
+                            const definitionHTML = highlight(definitionText);
+
+                            listItem.innerHTML = `<strong>${titleHTML}</strong>${definitionHTML}`;
+                            list.appendChild(listItem);
+                        });
+                        systemBlock.appendChild(list);
+                    });
+
+                    resultsContainer.appendChild(systemBlock);
+                });
+            }
+            
+            /**
+             * Performs the search on the loaded data.
+             */
+            function handleSearch() {
+                const query = searchInput.value.trim().toLowerCase();
+
+                if (query.length < 2) {
+                    resultsContainer.innerHTML = `<div class="info-message">Start typing above to search the systems.</div>`;
+                    return;
+                }
+
+                const filteredResults = [];
+
+                allSystemsData.forEach(system => {
+                    const systemTitleMatch = system.system_title.toLowerCase().includes(query);
+                    const matchingSubsystems = [];
+
+                    system.subsystems.forEach(subsystem => {
+                        const subsystemTitleMatch = subsystem.title.toLowerCase().includes(query);
+                        const matchingDetails = [];
+
+                        if (subsystem.sub_subsystems) {
+                            subsystem.sub_subsystems.forEach(detail => {
+                                const titleMatch = detail.title.toLowerCase().includes(query);
+                                const definitionMatch = (detail.definition || "").toLowerCase().includes(query);
+                                const descriptionMatch = (detail.description || "").toLowerCase().includes(query);
+
+                                if (titleMatch || definitionMatch || descriptionMatch) {
+                                    matchingDetails.push(detail);
+                                }
+                            });
+                        }
+
+                        if (subsystemTitleMatch || matchingDetails.length > 0) {
+                            matchingSubsystems.push({
+                                ...subsystem,
+                                sub_subsystems: matchingDetails.length > 0 ? matchingDetails : (subsystemTitleMatch ? subsystem.sub_subsystems : [])
+                            });
+                        }
+                    });
+
+                    if (systemTitleMatch || matchingSubsystems.length > 0) {
+                        filteredResults.push({
+                            ...system,
+                            subsystems: matchingSubsystems.length > 0 ? matchingSubsystems : (systemTitleMatch ? system.subsystems : [])
+                        });
+                    }
+                });
+
+                renderResults(filteredResults, searchInput.value);
+            }
+
+            // --- Event Listener with Debouncing ---
+            // Debouncing prevents the search function from running on every single keystroke,
+            // which improves performance, especially with large datasets.
+            searchInput.addEventListener('input', () => {
+                clearTimeout(debounceTimer);
+                debounceTimer = setTimeout(() => {
+                    handleSearch();
+                }, 250); // Wait for 250ms after the user stops typing
+            });
+
+            // Initial load of the data
+            loadData();
+        });
+    </script>
+</body>
+</html> 

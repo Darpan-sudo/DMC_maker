@@ -1,0 +1,1794 @@
+[
+  {
+    "code": "A0",
+    "title": "Propulsion, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Propulsion, General"
+      }
+    ]
+  },
+  {
+    "code": "A1",
+    "title": "Power unit, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Power unit, General"
+      },
+      {
+        "code": "1",
+        "title": "Engine"
+      },
+      {
+        "code": "2",
+        "title": "Cooling system"
+      },
+      {
+        "code": "3",
+        "title": "Fuel systems"
+      },
+      {
+        "code": "4",
+        "title": "Air and exhaust systems"
+      },
+      {
+        "code": "5",
+        "title": "Lubrication systems"
+      },
+      {
+        "code": "6",
+        "title": "Electrical"
+      },
+      {
+        "code": "7",
+        "title": "Ancillary"
+      },
+      {
+        "code": "8",
+        "title": "Hydraulic"
+      }
+    ]
+  },
+  {
+    "code": "A2",
+    "title": "Transmission, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Transmission, General"
+      },
+      {
+        "code": "1",
+        "title": "Gearbox"
+      },
+      {
+        "code": "2",
+        "title": "Steering control assembly"
+      },
+      {
+        "code": "3",
+        "title": "Brake assembly"
+      },
+      {
+        "code": "4",
+        "title": "Auxiliary drive/power takeoff"
+      },
+      {
+        "code": "5",
+        "title": "Clutch"
+      },
+      {
+        "code": "6",
+        "title": "Drive shaft"
+      },
+      {
+        "code": "7",
+        "title": "Torque converter"
+      },
+      {
+        "code": "8",
+        "title": "Differential"
+      }
+    ]
+  },
+  {
+    "code": "A3",
+    "title": "Automotive/remote piloting and digital control systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Automotive/remote piloting and digital control systems, General"
+      },
+      {
+        "code": "1",
+        "title": "Control"
+      },
+      {
+        "code": "2",
+        "title": "Sensors"
+      },
+      {
+        "code": "3",
+        "title": "Indicators"
+      }
+    ]
+  },
+  {
+    "code": "A4",
+    "title": "Controls (drivers), General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Controls (drivers), General"
+      },
+      {
+        "code": "1",
+        "title": "Foot controls"
+      },
+      {
+        "code": "2",
+        "title": "Hand controls"
+      },
+      {
+        "code": "3",
+        "title": "Ancillary controls"
+      },
+      {
+        "code": "4",
+        "title": "Propulsion control systems"
+      },
+      {
+        "code": "5",
+        "title": "Instrumentation"
+      }
+    ]
+  },
+  {
+    "code": "A5",
+    "title": "Launcher propulsion, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher propulsion, General"
+      },
+      {
+        "code": "1",
+        "title": "Chemical"
+      },
+      {
+        "code": "2",
+        "title": "Mechanical"
+      },
+      {
+        "code": "3",
+        "title": "Electrical"
+      },
+      {
+        "code": "4",
+        "title": "Pneumatic"
+      }
+    ]
+  },
+  {
+    "code": "A6",
+    "title": "Projectile propulsion, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile propulsion, General"
+      },
+      {
+        "code": "1",
+        "title": "Chemical"
+      },
+      {
+        "code": "2",
+        "title": "Mechanical"
+      },
+      {
+        "code": "3",
+        "title": "Electrical"
+      },
+      {
+        "code": "4",
+        "title": "Pneumatic"
+      },
+      {
+        "code": "5",
+        "title": "Rocket motor"
+      }
+    ]
+  },
+  {
+    "code": "B0",
+    "title": "Structure, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Structure, General"
+      }
+    ]
+  },
+  {
+    "code": "B1",
+    "title": "Frame/carriage/trail legs, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Frame/carriage/trail legs, General"
+      },
+      {
+        "code": "1",
+        "title": "Frame/firing post"
+      },
+      {
+        "code": "2",
+        "title": "Carriage"
+      },
+      {
+        "code": "3",
+        "title": "Trail legs/spades"
+      },
+      {
+        "code": "4",
+        "title": "Traverse/elevation mechanism"
+      },
+      {
+        "code": "5",
+        "title": "Armor"
+      },
+      {
+        "code": "6",
+        "title": "Ammunition storage"
+      },
+      {
+        "code": "7",
+        "title": "Seats"
+      }
+    ]
+  },
+  {
+    "code": "B2",
+    "title": "Suspension/wheels, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Suspension/wheels, General"
+      },
+      {
+        "code": "1",
+        "title": "Suspension unit"
+      },
+      {
+        "code": "2",
+        "title": "Axle"
+      },
+      {
+        "code": "3",
+        "title": "Braking assembly"
+      }
+    ]
+  },
+  {
+    "code": "B3",
+    "title": "Projectile structure, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile structure, General"
+      },
+      {
+        "code": "1",
+        "title": "Projectile casing"
+      },
+      {
+        "code": "2",
+        "title": "Bomb housing"
+      },
+      {
+        "code": "3",
+        "title": "Torpedo body"
+      },
+      {
+        "code": "4",
+        "title": "Rocket housing"
+      }
+    ]
+  },
+  {
+    "code": "C0",
+    "title": "Armaments, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Armaments, General"
+      }
+    ]
+  },
+  {
+    "code": "C1",
+    "title": "Gun control systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Gun control systems, General"
+      },
+      {
+        "code": "1",
+        "title": "Installation"
+      },
+      {
+        "code": "2",
+        "title": "Control panel"
+      },
+      {
+        "code": "3",
+        "title": "Power supply"
+      },
+      {
+        "code": "4",
+        "title": "Switch units"
+      },
+      {
+        "code": "5",
+        "title": "Gun controller"
+      },
+      {
+        "code": "6",
+        "title": "Power motors"
+      },
+      {
+        "code": "7",
+        "title": "Gyroscope assembly"
+      },
+      {
+        "code": "8",
+        "title": "Ancillary"
+      }
+    ]
+  },
+  {
+    "code": "C2",
+    "title": "Fire control systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Fire control systems, General"
+      },
+      {
+        "code": "1",
+        "title": "Computer/interface"
+      },
+      {
+        "code": "2",
+        "title": "Control/monitor"
+      },
+      {
+        "code": "3",
+        "title": "Filter units"
+      },
+      {
+        "code": "4",
+        "title": "Sensors"
+      },
+      {
+        "code": "5",
+        "title": "Firing handles"
+      },
+      {
+        "code": "6",
+        "title": "Fire control boxes"
+      },
+      {
+        "code": "7",
+        "title": "Ancillary"
+      }
+    ]
+  },
+  {
+    "code": "C3",
+    "title": "Thermal imaging, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Thermal imaging, General"
+      },
+      {
+        "code": "1",
+        "title": "Sensor"
+      },
+      {
+        "code": "2",
+        "title": "Processing"
+      },
+      {
+        "code": "3",
+        "title": "Display"
+      },
+      {
+        "code": "4",
+        "title": "Control"
+      },
+      {
+        "code": "5",
+        "title": "Converter units"
+      },
+      {
+        "code": "6",
+        "title": "Structure and framework"
+      },
+      {
+        "code": "7",
+        "title": "Ancillary"
+      }
+    ]
+  },
+  {
+    "code": "C4",
+    "title": "Thermal imaging cooling systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Thermal imaging cooling systems, General"
+      },
+      {
+        "code": "1",
+        "title": "Compressors"
+      },
+      {
+        "code": "2",
+        "title": "Storage"
+      },
+      {
+        "code": "3",
+        "title": "Distribution"
+      },
+      {
+        "code": "4",
+        "title": "Indicating"
+      }
+    ]
+  },
+  {
+    "code": "C5",
+    "title": "Optical sighting systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Optical sighting systems, General"
+      },
+      {
+        "code": "1",
+        "title": "Surveillance"
+      },
+      {
+        "code": "2",
+        "title": "Sighting"
+      },
+      {
+        "code": "3",
+        "title": "Reticle image projector"
+      },
+      {
+        "code": "4",
+        "title": "Sighting units"
+      },
+      {
+        "code": "5",
+        "title": "Ancillary"
+      }
+    ]
+  },
+  {
+    "code": "C6",
+    "title": "Weapon/gun, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Weapon/gun, General"
+      },
+      {
+        "code": "1",
+        "title": "Launcher"
+      },
+      {
+        "code": "2",
+        "title": "Breech, housing and firing mechanism"
+      },
+      {
+        "code": "3",
+        "title": "Mountings"
+      },
+      {
+        "code": "4",
+        "title": "Recoil mechanism"
+      },
+      {
+        "code": "5",
+        "title": "Smoke discharger"
+      },
+      {
+        "code": "6",
+        "title": "Secondary armaments installation"
+      },
+      {
+        "code": "7",
+        "title": "Sights"
+      },
+      {
+        "code": "8",
+        "title": "Ancillary"
+      }
+    ]
+  },
+  {
+    "code": "C7",
+    "title": "Automatic loading systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Automatic loading systems, General"
+      },
+      {
+        "code": "1",
+        "title": "Storage (ready round)"
+      },
+      {
+        "code": "2",
+        "title": "Rocket pods/mine racks/dispeners"
+      },
+      {
+        "code": "3",
+        "title": "Transfer/lift"
+      },
+      {
+        "code": "4",
+        "title": "Loading/ramming"
+      },
+      {
+        "code": "5",
+        "title": "Feed mechanism"
+      },
+      {
+        "code": "6",
+        "title": "Automatic loading devices"
+      },
+      {
+        "code": "7",
+        "title": "Control"
+      }
+    ]
+  },
+  {
+    "code": "C8",
+    "title": "Armaments projectile, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Armaments projectile, General"
+      },
+      {
+        "code": "1",
+        "title": "Payload"
+      },
+      {
+        "code": "2",
+        "title": "Fuse"
+      },
+      {
+        "code": "3",
+        "title": "Initial safety & arming"
+      },
+      {
+        "code": "4",
+        "title": "Secondary safety & arming"
+      }
+    ]
+  },
+  {
+    "code": "C9",
+    "title": "Dispenser containing sub-munitions, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Dispenser containing sub-munitions, General"
+      },
+      {
+        "code": "1",
+        "title": "Tactical munitions dispenser"
+      }
+    ]
+  },
+  {
+    "code": "D0",
+    "title": "Electrical systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Electrical systems, General"
+      }
+    ]
+  },
+  {
+    "code": "D1",
+    "title": "Launcher electrical systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher electrical systems, General"
+      },
+      {
+        "code": "1",
+        "title": "Generating"
+      },
+      {
+        "code": "2",
+        "title": "Batteries"
+      },
+      {
+        "code": "3",
+        "title": "Instrumentation"
+      },
+      {
+        "code": "4",
+        "title": "Lights"
+      },
+      {
+        "code": "5",
+        "title": "Wiring"
+      },
+      {
+        "code": "6",
+        "title": "Electrical equipment"
+      },
+      {
+        "code": "7",
+        "title": "Distribution"
+      },
+      {
+        "code": "8",
+        "title": "Protection"
+      },
+      {
+        "code": "9",
+        "title": "Control"
+      }
+    ]
+  },
+  {
+    "code": "D2",
+    "title": "Projectile electrical systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile electrical systems, General"
+      },
+      {
+        "code": "1",
+        "title": "AC power"
+      },
+      {
+        "code": "2",
+        "title": "DC power"
+      },
+      {
+        "code": "3",
+        "title": "External power"
+      }
+    ]
+  },
+  {
+    "code": "E0",
+    "title": "Communications, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Communications, General"
+      }
+    ]
+  },
+  {
+    "code": "E1",
+    "title": "Launcher communications, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher communications, General"
+      },
+      {
+        "code": "1",
+        "title": "UHF/SHF/EHF"
+      },
+      {
+        "code": "2",
+        "title": "VHF"
+      },
+      {
+        "code": "3",
+        "title": "HF"
+      },
+      {
+        "code": "4",
+        "title": "LF"
+      },
+      {
+        "code": "5",
+        "title": "Audio"
+      },
+      {
+        "code": "6",
+        "title": "Digital"
+      },
+      {
+        "code": "7",
+        "title": "Satellite"
+      },
+      {
+        "code": "8",
+        "title": "Optical"
+      },
+      {
+        "code": "9",
+        "title": "Ancillary"
+      }
+    ]
+  },
+  {
+    "code": "E2",
+    "title": "Launcher identification friend/foe (IFF), General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher identification friend/foe (IFF), General"
+      },
+      {
+        "code": "1",
+        "title": "Transmitting"
+      },
+      {
+        "code": "2",
+        "title": "Receiving"
+      },
+      {
+        "code": "3",
+        "title": "Indicating"
+      }
+    ]
+  },
+  {
+    "code": "E3",
+    "title": "Projectile communications, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile communications, General"
+      },
+      {
+        "code": "1",
+        "title": "UHF/SHF/EHF"
+      },
+      {
+        "code": "2",
+        "title": "VHF"
+      },
+      {
+        "code": "3",
+        "title": "HF"
+      },
+      {
+        "code": "4",
+        "title": "LF"
+      },
+      {
+        "code": "5",
+        "title": "Digital"
+      },
+      {
+        "code": "6",
+        "title": "Satellite"
+      },
+      {
+        "code": "7",
+        "title": "Optical"
+      },
+      {
+        "code": "8",
+        "title": "Ancillary"
+      }
+    ]
+  },
+  {
+    "code": "E4",
+    "title": "Projectile identification friend/foe (IFF), General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile identification friend/foe (IFF), General"
+      },
+      {
+        "code": "1",
+        "title": "Transmitting"
+      },
+      {
+        "code": "2",
+        "title": "Receiving"
+      },
+      {
+        "code": "3",
+        "title": "Indicating"
+      }
+    ]
+  },
+  {
+    "code": "F0",
+    "title": "Navigation, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Navigation, General"
+      }
+    ]
+  },
+  {
+    "code": "F1",
+    "title": "Launcher navigation, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher navigation, General"
+      },
+      {
+        "code": "1",
+        "title": "Independent"
+      },
+      {
+        "code": "2",
+        "title": "Dependent"
+      },
+      {
+        "code": "3",
+        "title": "Computing"
+      }
+    ]
+  },
+  {
+    "code": "F2",
+    "title": "Launcher guidance and control, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher guidance and control, General"
+      },
+      {
+        "code": "1",
+        "title": "Computers/software"
+      },
+      {
+        "code": "2",
+        "title": "Control consoles"
+      }
+    ]
+  },
+  {
+    "code": "F3",
+    "title": "Projectile guidance and control, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile guidance and control, General"
+      },
+      {
+        "code": "1",
+        "title": "Projectile built-in stability mechanisms"
+      },
+      {
+        "code": "2",
+        "title": "Projectile built-in control mechanisms"
+      }
+    ]
+  },
+  {
+    "code": "G0",
+    "title": "Surveillance, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Surveillance, General"
+      }
+    ]
+  },
+  {
+    "code": "G1",
+    "title": "Launcher surveillance, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher surveillance, General"
+      },
+      {
+        "code": "1",
+        "title": "Control"
+      },
+      {
+        "code": "2",
+        "title": "Indicating"
+      },
+      {
+        "code": "3",
+        "title": "Recording"
+      },
+      {
+        "code": "4",
+        "title": "Infra-red"
+      },
+      {
+        "code": "5",
+        "title": "Laser"
+      },
+      {
+        "code": "6",
+        "title": "Radar"
+      },
+      {
+        "code": "7",
+        "title": "Magnetic"
+      },
+      {
+        "code": "8",
+        "title": "Sonar"
+      },
+      {
+        "code": "9",
+        "title": "Acoustic"
+      }
+    ]
+  },
+  {
+    "code": "G2",
+    "title": "Launcher sensors, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher sensors, General"
+      },
+      {
+        "code": "1",
+        "title": "Radar"
+      },
+      {
+        "code": "2",
+        "title": "Sonar"
+      },
+      {
+        "code": "3",
+        "title": "Thermal"
+      },
+      {
+        "code": "4",
+        "title": "Laser"
+      },
+      {
+        "code": "5",
+        "title": "Magnetic"
+      },
+      {
+        "code": "6",
+        "title": "Acoustic"
+      },
+      {
+        "code": "7",
+        "title": "Pressure"
+      },
+      {
+        "code": "8",
+        "title": "Proximity"
+      }
+    ]
+  },
+  {
+    "code": "G3",
+    "title": "Projectile sensors, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile sensors, General"
+      },
+      {
+        "code": "1",
+        "title": "Radar"
+      },
+      {
+        "code": "2",
+        "title": "Sonar"
+      },
+      {
+        "code": "3",
+        "title": "Thermal"
+      },
+      {
+        "code": "4",
+        "title": "Laser"
+      },
+      {
+        "code": "5",
+        "title": "Magnetic"
+      },
+      {
+        "code": "6",
+        "title": "Acoustic"
+      },
+      {
+        "code": "7",
+        "title": "Pressure"
+      },
+      {
+        "code": "8",
+        "title": "Proximity"
+      }
+    ]
+  },
+  {
+    "code": "G4",
+    "title": "Meteorological/atmospheric research, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Meteorological/atmospheric research, General"
+      },
+      {
+        "code": "1",
+        "title": "Weather"
+      },
+      {
+        "code": "2",
+        "title": "Air turbulence"
+      },
+      {
+        "code": "3",
+        "title": "Pollutants"
+      },
+      {
+        "code": "4",
+        "title": "Magnetic/gravitational"
+      }
+    ]
+  },
+  {
+    "code": "H0",
+    "title": "Steering, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Steering, General"
+      }
+    ]
+  },
+  {
+    "code": "H1",
+    "title": "Launcher guidance, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher guidance, General"
+      },
+      {
+        "code": "1",
+        "title": "Guidance mechanism"
+      }
+    ]
+  },
+  {
+    "code": "H2",
+    "title": "Projectile guidance, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile guidance, General"
+      },
+      {
+        "code": "1",
+        "title": "Projectile direction control"
+      }
+    ]
+  },
+  {
+    "code": "J0",
+    "title": "Ventilation/heating/cooling, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Ventilation/heating/cooling, General"
+      }
+    ]
+  },
+  {
+    "code": "J1",
+    "title": "Launcher ventilation/heating/cooling, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher ventilation/heating/cooling, General"
+      },
+      {
+        "code": "1",
+        "title": "Compression"
+      },
+      {
+        "code": "2",
+        "title": "Distribution"
+      },
+      {
+        "code": "3",
+        "title": "Heating"
+      },
+      {
+        "code": "4",
+        "title": "Cooling"
+      },
+      {
+        "code": "5",
+        "title": "Temperature control"
+      },
+      {
+        "code": "6",
+        "title": "Moisture/air"
+      },
+      {
+        "code": "7",
+        "title": "Liquid coolant"
+      }
+    ]
+  },
+  {
+    "code": "J2",
+    "title": "Projectile ventilation/heating/cooling, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile ventilation/heating/cooling, General"
+      },
+      {
+        "code": "1",
+        "title": "Compression"
+      },
+      {
+        "code": "2",
+        "title": "Distribution"
+      },
+      {
+        "code": "3",
+        "title": "Heating"
+      },
+      {
+        "code": "4",
+        "title": "Cooling"
+      },
+      {
+        "code": "5",
+        "title": "Temperature control"
+      },
+      {
+        "code": "6",
+        "title": "Moisture/air"
+      },
+      {
+        "code": "7",
+        "title": "Liquid coolant"
+      }
+    ]
+  },
+  {
+    "code": "K0",
+    "title": "Hydraulic systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Hydraulic systems, General"
+      }
+    ]
+  },
+  {
+    "code": "K1",
+    "title": "Launcher hydraulic system, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher hydraulic system, General"
+      },
+      {
+        "code": "1",
+        "title": "Main"
+      },
+      {
+        "code": "2",
+        "title": "Auxiliary"
+      },
+      {
+        "code": "3",
+        "title": "Indicating"
+      }
+    ]
+  },
+  {
+    "code": "K2",
+    "title": "Projectile hydraulic system, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile hydraulic system, General"
+      },
+      {
+        "code": "1",
+        "title": "Main"
+      },
+      {
+        "code": "2",
+        "title": "Auxiliary"
+      },
+      {
+        "code": "3",
+        "title": "Indicating"
+      }
+    ]
+  },
+  {
+    "code": "K3",
+    "title": "Launcher pneumatic systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher pneumatic systems, General"
+      },
+      {
+        "code": "1",
+        "title": "Main"
+      },
+      {
+        "code": "2",
+        "title": "Auxiliary"
+      },
+      {
+        "code": "3",
+        "title": "Indicating"
+      }
+    ]
+  },
+  {
+    "code": "K4",
+    "title": "Projectile pneumatic systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile pneumatic systems, General"
+      },
+      {
+        "code": "1",
+        "title": "Main"
+      },
+      {
+        "code": "2",
+        "title": "Auxiliary"
+      },
+      {
+        "code": "3",
+        "title": "Indicating"
+      }
+    ]
+  },
+  {
+    "code": "L0",
+    "title": "Electronic system, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Electronic system, General"
+      }
+    ]
+  },
+  {
+    "code": "L1",
+    "title": "Launcher electronic system, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher electronic system, General"
+      }
+    ]
+  },
+  {
+    "code": "L2",
+    "title": "Projectile electronic system, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile electronic system, General"
+      }
+    ]
+  },
+  {
+    "code": "M0",
+    "title": "Auxiliary, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Auxiliary, General"
+      }
+    ]
+  },
+  {
+    "code": "M1",
+    "title": "Launcher auxiliary systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher auxiliary systems, General"
+      },
+      {
+        "code": "1",
+        "title": "Magazine"
+      }
+    ]
+  },
+  {
+    "code": "M2",
+    "title": "Projectile auxiliary systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile auxiliary systems, General"
+      }
+    ]
+  },
+  {
+    "code": "M3",
+    "title": "Adapter kits, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Adapter kits, General"
+      }
+    ]
+  },
+  {
+    "code": "N0",
+    "title": "Survivability, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Survivability, General"
+      }
+    ]
+  },
+  {
+    "code": "N1",
+    "title": "Launcher fire protection systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher fire protection systems, General"
+      },
+      {
+        "code": "1",
+        "title": "Detecting"
+      },
+      {
+        "code": "2",
+        "title": "Indicating"
+      },
+      {
+        "code": "3",
+        "title": "Extinguishing"
+      }
+    ]
+  },
+  {
+    "code": "N2",
+    "title": "Launcher nuclear, biological and chemical protection, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher nuclear, biological and chemical protection, General"
+      },
+      {
+        "code": "1",
+        "title": "Pack"
+      },
+      {
+        "code": "2",
+        "title": "Control"
+      },
+      {
+        "code": "3",
+        "title": "Pressure relief"
+      },
+      {
+        "code": "4",
+        "title": "Door assemblies"
+      },
+      {
+        "code": "5",
+        "title": "Ancillary"
+      }
+    ]
+  },
+  {
+    "code": "N3",
+    "title": "Projectile fire protection systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile fire protection systems, General"
+      },
+      {
+        "code": "1",
+        "title": "Detecting"
+      },
+      {
+        "code": "2",
+        "title": "Indicating"
+      },
+      {
+        "code": "3",
+        "title": "Extinguishing"
+      }
+    ]
+  },
+  {
+    "code": "N4",
+    "title": "Projectile nuclear, biological and chemical protection, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile nuclear, biological and chemical protection, General"
+      },
+      {
+        "code": "1",
+        "title": "Pack"
+      },
+      {
+        "code": "2",
+        "title": "Control"
+      },
+      {
+        "code": "3",
+        "title": "Pressure relief"
+      },
+      {
+        "code": "4",
+        "title": "Door assemblies"
+      },
+      {
+        "code": "5",
+        "title": "Ancillary"
+      }
+    ]
+  },
+  {
+    "code": "P0",
+    "title": "Special equipment, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Special equipment, General"
+      }
+    ]
+  },
+  {
+    "code": "P1",
+    "title": "Launcher special to type equipment, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher special to type equipment, General"
+      },
+      {
+        "code": "1",
+        "title": "Launcher special recovery equipment"
+      },
+      {
+        "code": "2",
+        "title": "Launcher special fit equipment"
+      },
+      {
+        "code": "3",
+        "title": "Launcher special purpose equipment"
+      },
+      {
+        "code": "4",
+        "title": "Installation kit"
+      },
+      {
+        "code": "5",
+        "title": "Portability kit"
+      },
+      {
+        "code": "6",
+        "title": "Bore variation/velocity change kits"
+      },
+      {
+        "code": "7",
+        "title": "Winterization kit"
+      }
+    ]
+  },
+  {
+    "code": "P2",
+    "title": "Projectile special equipment/systems, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile special equipment/systems, General"
+      },
+      {
+        "code": "1",
+        "title": "Portability kit"
+      }
+    ]
+  },
+  {
+    "code": "Q0",
+    "title": "Outfit and furnishings, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Outfit and furnishings, General"
+      }
+    ]
+  },
+  {
+    "code": "Q1",
+    "title": "Launcher stowage, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher stowage, General"
+      },
+      {
+        "code": "1",
+        "title": "Charge bin"
+      },
+      {
+        "code": "2",
+        "title": "Shell stowage"
+      },
+      {
+        "code": "3",
+        "title": "Ammunition"
+      },
+      {
+        "code": "4",
+        "title": "Launcher internal"
+      },
+      {
+        "code": "5",
+        "title": "Launcher external"
+      }
+    ]
+  },
+  {
+    "code": "Q2",
+    "title": "Complete equipment schedule (CES), General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Complete equipment schedule (CES), General"
+      },
+      {
+        "code": "1",
+        "title": "Production CES"
+      },
+      {
+        "code": "2",
+        "title": "Service CES"
+      },
+      {
+        "code": "3",
+        "title": "Complex CES"
+      }
+    ]
+  },
+  {
+    "code": "Q3",
+    "title": "Projectile stowage, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile stowage, General"
+      }
+    ]
+  },
+  {
+    "code": "R0",
+    "title": "Training, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Training, General"
+      }
+    ]
+  },
+  {
+    "code": "R1",
+    "title": "Training services, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Training services, General"
+      },
+      {
+        "code": "1",
+        "title": "Devices/accessories/aids"
+      },
+      {
+        "code": "2",
+        "title": "Equipment"
+      },
+      {
+        "code": "3",
+        "title": "Facilities"
+      }
+    ]
+  },
+  {
+    "code": "S0",
+    "title": "Repair test and support, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Repair test and support, General"
+      }
+    ]
+  },
+  {
+    "code": "S1",
+    "title": "Launcher repair facilities, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher repair facilities, General"
+      },
+      {
+        "code": "1",
+        "title": "Mobile"
+      },
+      {
+        "code": "2",
+        "title": "Fixed"
+      }
+    ]
+  },
+  {
+    "code": "S2",
+    "title": "Sighting systems repair facility, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Sighting systems repair facility, General"
+      },
+      {
+        "code": "1",
+        "title": "Mobile"
+      },
+      {
+        "code": "2",
+        "title": "Fixed"
+      }
+    ]
+  },
+  {
+    "code": "S3",
+    "title": "Thermal imaging repair facility, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Thermal imaging repair facility, General"
+      },
+      {
+        "code": "1",
+        "title": "Mobile"
+      },
+      {
+        "code": "2",
+        "title": "Fixed"
+      }
+    ]
+  },
+  {
+    "code": "S4",
+    "title": "General purpose electronic repair facility, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "General purpose electronic repair facility, General"
+      },
+      {
+        "code": "1",
+        "title": "Mobile"
+      },
+      {
+        "code": "2",
+        "title": "Fixed"
+      }
+    ]
+  },
+  {
+    "code": "S5",
+    "title": "Projectile repair facilities, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile repair facilities, General"
+      },
+      {
+        "code": "1",
+        "title": "Mobile"
+      },
+      {
+        "code": "2",
+        "title": "Fixed"
+      }
+    ]
+  },
+  {
+    "code": "S6",
+    "title": "Launcher common support equipment, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher common support equipment, General"
+      }
+    ]
+  },
+  {
+    "code": "S7",
+    "title": "Projectile common support equipment, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile common support equipment, General"
+      }
+    ]
+  },
+  {
+    "code": "S8",
+    "title": "Launcher test and measurement equipment, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher test and measurement equipment, General"
+      }
+    ]
+  },
+  {
+    "code": "S9",
+    "title": "Projectile test and measurement equipment, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile test and measurement equipment, General"
+      }
+    ]
+  },
+  {
+    "code": "SA",
+    "title": "Launcher support and handling equipment, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Launcher support and handling equipment, General"
+      }
+    ]
+  },
+  {
+    "code": "SB",
+    "title": "Projectile support and handling equipment, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Projectile support and handling equipment, General"
+      }
+    ]
+  }
+]

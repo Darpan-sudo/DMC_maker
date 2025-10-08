@@ -1,0 +1,417 @@
+[
+  {
+    "code": "AA",
+    "title": "Voltage, current and resistance measuring and indicating",
+    "subSystems": []
+  },
+  {
+    "code": "AB",
+    "title": "Standing wave ratio and impedance measuring",
+    "subSystems": []
+  },
+  {
+    "code": "AC",
+    "title": "Waveform measuring and analyzing",
+    "subSystems": []
+  },
+  {
+    "code": "AD",
+    "title": "Power and mechanical energy measuring",
+    "subSystems": []
+  },
+  {
+    "code": "AE",
+    "title": "Intensity measuring",
+    "subSystems": []
+  },
+  {
+    "code": "AF",
+    "title": "Acceleration, velocity, rate, frequency and time measuring and counting",
+    "subSystems": []
+  },
+  {
+    "code": "AG",
+    "title": "Optical measuring, testing and aligning",
+    "subSystems": []
+  },
+  {
+    "code": "AH",
+    "title": "Material measuring and testing",
+    "subSystems": []
+  },
+  {
+    "code": "AJ",
+    "title": "Multifunction measuring and testing",
+    "subSystems": []
+  },
+  {
+    "code": "AK",
+    "title": "Standards and calibration equipment for measuring and testing",
+    "subSystems": []
+  },
+  {
+    "code": "AL",
+    "title": "Active devices for test purposes",
+    "subSystems": []
+  },
+  {
+    "code": "AM",
+    "title": "Passive devices for test purposes",
+    "subSystems": []
+  },
+  {
+    "code": "AN",
+    "title": "Nondestructive inspection and oil analysis",
+    "subSystems": []
+  },
+  {
+    "code": "BA",
+    "title": "Signal generating",
+    "subSystems": []
+  },
+  {
+    "code": "BB",
+    "title": "Electrical power supplying, generating, storing and converting",
+    "subSystems": []
+  },
+  {
+    "code": "BC",
+    "title": "Mechanical, hydraulic, pneumatic and vacuum power supplying, storing and converting",
+    "subSystems": []
+  },
+  {
+    "code": "CA",
+    "title": "Communicating",
+    "subSystems": []
+  },
+  {
+    "code": "CB",
+    "title": "Signaling",
+    "subSystems": []
+  },
+  {
+    "code": "CC",
+    "title": "Lighting",
+    "subSystems": []
+  },
+  {
+    "code": "DA",
+    "title": "Engine checkout and testing",
+    "subSystems": []
+  },
+  {
+    "code": "DB",
+    "title": "Missile system checkout and testing",
+    "subSystems": []
+  },
+  {
+    "code": "EA",
+    "title": "Gas storage, processing, supplying and shipping",
+    "subSystems": []
+  },
+  {
+    "code": "EB",
+    "title": "Liquid storage, processing, supplying and shipping",
+    "subSystems": []
+  },
+  {
+    "code": "FA",
+    "title": "Shelters and chambers",
+    "subSystems": []
+  },
+  {
+    "code": "FB",
+    "title": "Protective deflectors, shields, screens and coverings",
+    "subSystems": []
+  },
+  {
+    "code": "FC",
+    "title": "Supports for shoring and shipping",
+    "subSystems": []
+  },
+  {
+    "code": "FD",
+    "title": "Special purpose and multipurpose devices",
+    "subSystems": []
+  },
+  {
+    "code": "FE",
+    "title": "Flight clothing and accessories",
+    "subSystems": []
+  },
+  {
+    "code": "GA",
+    "title": "General mechanical cleaning, degreasing and scaling",
+    "subSystems": []
+  },
+  {
+    "code": "GB",
+    "title": "Deicing and decontaminating",
+    "subSystems": []
+  },
+  {
+    "code": "GC",
+    "title": "Road and runway cleaning and repairing",
+    "subSystems": []
+  },
+  {
+    "code": "GD",
+    "title": "Lubricating",
+    "subSystems": []
+  },
+  {
+    "code": "GE",
+    "title": "Wheel, tire and mechanical system servicing",
+    "subSystems": []
+  },
+  {
+    "code": "GF",
+    "title": "Special purpose and multipurpose servicing",
+    "subSystems": []
+  },
+  {
+    "code": "GG",
+    "title": "Maintenance platform, stands, supports and accessories",
+    "subSystems": []
+  },
+  {
+    "code": "GH",
+    "title": "Special machines",
+    "subSystems": []
+  },
+  {
+    "code": "HA",
+    "title": "Hoisting, jacking, lifting, towing and positioning",
+    "subSystems": []
+  },
+  {
+    "code": "HB",
+    "title": "Transporting of equipment and solid material",
+    "subSystems": []
+  },
+  {
+    "code": "HC",
+    "title": "Launching",
+    "subSystems": []
+  },
+  {
+    "code": "HD",
+    "title": "Arresting, parking and securing",
+    "subSystems": []
+  },
+  {
+    "code": "HE",
+    "title": "Special purpose and multipurpose handling and moving",
+    "subSystems": []
+  },
+  {
+    "code": "HF",
+    "title": "Propulsion system",
+    "subSystems": []
+  },
+  {
+    "code": "JA",
+    "title": "Heating",
+    "subSystems": []
+  },
+  {
+    "code": "JB",
+    "title": "Air cooling and air conditioning",
+    "subSystems": []
+  },
+  {
+    "code": "JC",
+    "title": "Ventilating and air circulation",
+    "subSystems": []
+  },
+  {
+    "code": "JD",
+    "title": "Humidity controlling",
+    "subSystems": []
+  },
+  {
+    "code": "JE",
+    "title": "Refrigerating",
+    "subSystems": []
+  },
+  {
+    "code": "JF",
+    "title": "Multipurpose and special purpose equipment",
+    "subSystems": []
+  },
+  {
+    "code": "JG",
+    "title": "Pressurizing",
+    "subSystems": []
+  },
+  {
+    "code": "JH",
+    "title": "Water cooling",
+    "subSystems": []
+  },
+  {
+    "code": "JI",
+    "title": "Filtering",
+    "subSystems": []
+  },
+  {
+    "code": "KA",
+    "title": "Fire fighting, crash and rescue equipment",
+    "subSystems": []
+  },
+  {
+    "code": "KB",
+    "title": "Survival equipment and devices",
+    "subSystems": []
+  },
+  {
+    "code": "LA",
+    "title": "Pilot and flight crew flight simulators",
+    "subSystems": []
+  },
+  {
+    "code": "LB",
+    "title": "Ground crew training flight simulators",
+    "subSystems": []
+  },
+  {
+    "code": "LC",
+    "title": "Armament trainers",
+    "subSystems": []
+  },
+  {
+    "code": "LD",
+    "title": "Navigation trainers",
+    "subSystems": []
+  },
+  {
+    "code": "LE",
+    "title": "Radar and communications trainers",
+    "subSystems": []
+  },
+  {
+    "code": "LF",
+    "title": "Psychological and psycho-physiological trainers",
+    "subSystems": []
+  },
+  {
+    "code": "LG",
+    "title": "Ground-to-ground and ground-to-air missile trainers",
+    "subSystems": []
+  },
+  {
+    "code": "LH",
+    "title": "Special project trainers",
+    "subSystems": []
+  },
+  {
+    "code": "LJ",
+    "title": "Training aids",
+    "subSystems": []
+  },
+  {
+    "code": "LK",
+    "title": "Command training programs",
+    "subSystems": []
+  },
+  {
+    "code": "LL",
+    "title": "Miscellaneous training and simulating devices",
+    "subSystems": []
+  },
+  {
+    "code": "MA",
+    "title": "Detecting, ranging and fire control",
+    "subSystems": []
+  },
+  {
+    "code": "MB",
+    "title": "Directing",
+    "subSystems": []
+  },
+  {
+    "code": "MC",
+    "title": "Miscellaneous fire control",
+    "subSystems": []
+  },
+  {
+    "code": "NA",
+    "title": "Guns",
+    "subSystems": []
+  },
+  {
+    "code": "NB",
+    "title": "Ammunition",
+    "subSystems": []
+  },
+  {
+    "code": "NC",
+    "title": "Bombs, rockets and missiles",
+    "subSystems": []
+  },
+  {
+    "code": "OA",
+    "title": "Automatic flight or remote control",
+    "subSystems": []
+  },
+  {
+    "code": "OB",
+    "title": "Navigation",
+    "subSystems": []
+  },
+  {
+    "code": "PA",
+    "title": "Engine ignition system",
+    "subSystems": []
+  },
+  {
+    "code": "PB",
+    "title": "Special ignition systems",
+    "subSystems": []
+  },
+  {
+    "code": "QA",
+    "title": "Picture taking equipment",
+    "subSystems": []
+  },
+  {
+    "code": "QB",
+    "title": "Picture processing equipment",
+    "subSystems": []
+  },
+  {
+    "code": "QC",
+    "title": "Picture using equipment",
+    "subSystems": []
+  },
+  {
+    "code": "RA",
+    "title": "Analog computing",
+    "subSystems": []
+  },
+  {
+    "code": "RB",
+    "title": "Digital computing",
+    "subSystems": []
+  },
+  {
+    "code": "RC",
+    "title": "Hybrid computing",
+    "subSystems": []
+  },
+  {
+    "code": "RD",
+    "title": "Input/output and storage",
+    "subSystems": []
+  },
+  {
+    "code": "RE",
+    "title": "Collating, reading and interpreting",
+    "subSystems": []
+  },
+  {
+    "code": "RF",
+    "title": "Special purpose equipment",
+    "subSystems": []
+  }
+]

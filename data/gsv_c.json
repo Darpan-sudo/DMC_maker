@@ -1,0 +1,1632 @@
+{
+  "A": [
+    {
+      "code": "A0",
+      "title": "Propulsion, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "A1",
+      "title": "Power pack - General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Main engine"
+        },
+        {
+          "code": "2",
+          "title": "Transmission"
+        },
+        {
+          "code": "3",
+          "title": "Power pack Interfaces"
+        }
+      ]
+    },
+    {
+      "code": "A2",
+      "title": "Power unit, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Engine"
+        },
+        {
+          "code": "2",
+          "title": "Cooling system"
+        },
+        {
+          "code": "3",
+          "title": "Fuel systems"
+        },
+        {
+          "code": "4",
+          "title": "Air and exhaust systems"
+        },
+        {
+          "code": "5",
+          "title": "Lubrication systems"
+        },
+        {
+          "code": "6",
+          "title": "Electrical"
+        },
+        {
+          "code": "7",
+          "title": "Ancillary"
+        },
+        {
+          "code": "8",
+          "title": "Hydraulic"
+        }
+      ]
+    },
+    {
+      "code": "A3",
+      "title": "Engine cooling system, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Fluid"
+        },
+        {
+          "code": "2",
+          "title": "Air"
+        }
+      ]
+    },
+    {
+      "code": "A4",
+      "title": "Fuel systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Storage"
+        },
+        {
+          "code": "2",
+          "title": "Distribution"
+        },
+        {
+          "code": "3",
+          "title": "Priming"
+        },
+        {
+          "code": "4",
+          "title": "Fuel injection"
+        },
+        {
+          "code": "5",
+          "title": "Indicating"
+        },
+        {
+          "code": "6",
+          "title": "Venting and de-fuelling"
+        }
+      ]
+    },
+    {
+      "code": "A5",
+      "title": "Air and exhaust systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Air system"
+        },
+        {
+          "code": "2",
+          "title": "Collector"
+        },
+        {
+          "code": "3",
+          "title": "Noise suppression"
+        },
+        {
+          "code": "4",
+          "title": "Emission control"
+        }
+      ]
+    },
+    {
+      "code": "A6",
+      "title": "Lubrication systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Storage"
+        },
+        {
+          "code": "2",
+          "title": "Distribution"
+        },
+        {
+          "code": "3",
+          "title": "Indicating"
+        }
+      ]
+    },
+    {
+      "code": "A7",
+      "title": "Transmission, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Gearbox"
+        },
+        {
+          "code": "2",
+          "title": "Steering control assembly"
+        },
+        {
+          "code": "3",
+          "title": "Brake assembly"
+        },
+        {
+          "code": "4",
+          "title": "Auxiliary drive/power takeoff"
+        },
+        {
+          "code": "5",
+          "title": "Clutch"
+        },
+        {
+          "code": "6",
+          "title": "Drive shaft"
+        },
+        {
+          "code": "7",
+          "title": "Torque converter"
+        },
+        {
+          "code": "8",
+          "title": "Differential"
+        }
+      ]
+    },
+    {
+      "code": "A8",
+      "title": "Automotive/remote piloting and digital control systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Control"
+        },
+        {
+          "code": "2",
+          "title": "Sensors"
+        },
+        {
+          "code": "3",
+          "title": "Indicators"
+        }
+      ]
+    },
+    {
+      "code": "A9",
+      "title": "Controls (drivers), General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Foot controls"
+        },
+        {
+          "code": "2",
+          "title": "Hand controls"
+        },
+        {
+          "code": "3",
+          "title": "Ancillary controls"
+        },
+        {
+          "code": "4",
+          "title": "Propulsion control systems"
+        },
+        {
+          "code": "5",
+          "title": "Instrumentation"
+        }
+      ]
+    }
+  ],
+  "B": [
+    {
+      "code": "B0",
+      "title": "Structure, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "B1",
+      "title": "Hull/frame, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Internal mountings"
+        },
+        {
+          "code": "2",
+          "title": "External mountings"
+        },
+        {
+          "code": "3",
+          "title": "Doors/hatches"
+        },
+        {
+          "code": "4",
+          "title": "Seats"
+        },
+        {
+          "code": "5",
+          "title": "Drinking water tank"
+        },
+        {
+          "code": "6",
+          "title": "Access cover plates"
+        },
+        {
+          "code": "7",
+          "title": "Gun crutch/depression rails"
+        },
+        {
+          "code": "8",
+          "title": "Skirting plates/brackets/splash plates"
+        }
+      ]
+    },
+    {
+      "code": "B2",
+      "title": "Body/cab, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Internal mountings"
+        },
+        {
+          "code": "2",
+          "title": "External mountings"
+        },
+        {
+          "code": "3",
+          "title": "Doors/hatches"
+        },
+        {
+          "code": "4",
+          "title": "Seats"
+        },
+        {
+          "code": "5",
+          "title": "Drinking water tank"
+        },
+        {
+          "code": "6",
+          "title": "Access panels"
+        },
+        {
+          "code": "7",
+          "title": "Load bay"
+        },
+        {
+          "code": "8",
+          "title": "Ancillary"
+        }
+      ]
+    },
+    {
+      "code": "B3",
+      "title": "Suspension/track/wheels, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Suspension unit"
+        },
+        {
+          "code": "2",
+          "title": "Road wheel hub assembly"
+        },
+        {
+          "code": "3",
+          "title": "Sprocket wheel assembly"
+        },
+        {
+          "code": "4",
+          "title": "Track assembly"
+        },
+        {
+          "code": "5",
+          "title": "Idler wheels"
+        },
+        {
+          "code": "6",
+          "title": "Roller assembly"
+        },
+        {
+          "code": "7",
+          "title": "Axle"
+        }
+      ]
+    },
+    {
+      "code": "B4",
+      "title": "Turret assembly, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Internal mountings"
+        },
+        {
+          "code": "2",
+          "title": "External mountings"
+        },
+        {
+          "code": "3",
+          "title": "Hatches"
+        },
+        {
+          "code": "4",
+          "title": "Seats"
+        },
+        {
+          "code": "5",
+          "title": "Ring assembly"
+        },
+        {
+          "code": "6",
+          "title": "Cupola"
+        },
+        {
+          "code": "7",
+          "title": "Elevating/traversing gearbox"
+        },
+        {
+          "code": "8",
+          "title": "Turntable assembly"
+        },
+        {
+          "code": "9",
+          "title": "Ancillary"
+        }
+      ]
+    }
+  ],
+  "C": [
+    {
+      "code": "C0",
+      "title": "Armaments, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "C1",
+      "title": "Gun control systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Installation"
+        },
+        {
+          "code": "2",
+          "title": "Control panel"
+        },
+        {
+          "code": "3",
+          "title": "Power supply"
+        },
+        {
+          "code": "4",
+          "title": "Switch units"
+        },
+        {
+          "code": "5",
+          "title": "Gun controller"
+        },
+        {
+          "code": "6",
+          "title": "Power motors"
+        },
+        {
+          "code": "7",
+          "title": "Gyroscope assembly"
+        },
+        {
+          "code": "8",
+          "title": "Ancillary"
+        }
+      ]
+    },
+    {
+      "code": "C2",
+      "title": "Fire control systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Computer/interface"
+        },
+        {
+          "code": "2",
+          "title": "Control/monitor"
+        },
+        {
+          "code": "3",
+          "title": "Filter units"
+        },
+        {
+          "code": "4",
+          "title": "Sensors"
+        },
+        {
+          "code": "5",
+          "title": "Firing handles"
+        },
+        {
+          "code": "6",
+          "title": "Fire control boxes"
+        },
+        {
+          "code": "7",
+          "title": "Ancillary"
+        }
+      ]
+    },
+    {
+      "code": "C3",
+      "title": "Thermal imaging, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Sensor"
+        },
+        {
+          "code": "2",
+          "title": "Processing"
+        },
+        {
+          "code": "3",
+          "title": "Display"
+        },
+        {
+          "code": "4",
+          "title": "Control"
+        },
+        {
+          "code": "5",
+          "title": "Converter units"
+        },
+        {
+          "code": "6",
+          "title": "Structure and framework"
+        },
+        {
+          "code": "7",
+          "title": "Ancillary"
+        }
+      ]
+    },
+    {
+      "code": "C4",
+      "title": "Thermal imaging cooling systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Compressors"
+        },
+        {
+          "code": "2",
+          "title": "Storage"
+        },
+        {
+          "code": "3",
+          "title": "Distribution"
+        },
+        {
+          "code": "4",
+          "title": "Indicating"
+        }
+      ]
+    },
+    {
+      "code": "C5",
+      "title": "Optical sighting systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Surveillance"
+        },
+        {
+          "code": "2",
+          "title": "Sighting"
+        },
+        {
+          "code": "3",
+          "title": "Reticle image projector"
+        },
+        {
+          "code": "4",
+          "title": "Sighting unit"
+        },
+        {
+          "code": "5",
+          "title": "Ancillary"
+        }
+      ]
+    },
+    {
+      "code": "C6",
+      "title": "Weapon/gun, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Barrel"
+        },
+        {
+          "code": "2",
+          "title": "Breech, housing and firing mechanism"
+        },
+        {
+          "code": "3",
+          "title": "Mountings"
+        },
+        {
+          "code": "4",
+          "title": "Recoil mechanism"
+        },
+        {
+          "code": "5",
+          "title": "Smoke discharger"
+        },
+        {
+          "code": "6",
+          "title": "Secondary armaments installation"
+        },
+        {
+          "code": "7",
+          "title": "Sights"
+        },
+        {
+          "code": "8",
+          "title": "Ancillary"
+        }
+      ]
+    },
+    {
+      "code": "C7",
+      "title": "Automatic loading systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Storage (ready round)"
+        },
+        {
+          "code": "2",
+          "title": "Transfer/lift"
+        },
+        {
+          "code": "3",
+          "title": "Loading/ramming"
+        },
+        {
+          "code": "4",
+          "title": "Control"
+        }
+      ]
+    }
+  ],
+  "D": [
+    {
+      "code": "D0",
+      "title": "Electrical systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "D1",
+      "title": "Electrical systems (engine/power pack), General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Generating"
+        },
+        {
+          "code": "2",
+          "title": "Batteries"
+        },
+        {
+          "code": "3",
+          "title": "Instrumentation"
+        },
+        {
+          "code": "4",
+          "title": "Lights"
+        },
+        {
+          "code": "5",
+          "title": "Wiring"
+        },
+        {
+          "code": "6",
+          "title": "Electrical equipment"
+        },
+        {
+          "code": "7",
+          "title": "Distribution"
+        },
+        {
+          "code": "8",
+          "title": "Protection"
+        },
+        {
+          "code": "9",
+          "title": "Control"
+        }
+      ]
+    },
+    {
+      "code": "D2",
+      "title": "Electrical systems (hull/frame), General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Internal electrical systems"
+        },
+        {
+          "code": "2",
+          "title": "Batteries"
+        },
+        {
+          "code": "3",
+          "title": "Internal lights"
+        },
+        {
+          "code": "4",
+          "title": "External electrical systems"
+        },
+        {
+          "code": "5",
+          "title": "Wiring"
+        },
+        {
+          "code": "6",
+          "title": "Electrical equipment"
+        },
+        {
+          "code": "7",
+          "title": "Distribution"
+        },
+        {
+          "code": "8",
+          "title": "Protection"
+        },
+        {
+          "code": "9",
+          "title": "Control"
+        }
+      ]
+    },
+    {
+      "code": "D3",
+      "title": "Electrical systems (body/cab), General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Generating"
+        },
+        {
+          "code": "2",
+          "title": "Batteries"
+        },
+        {
+          "code": "3",
+          "title": "Instrumentation"
+        },
+        {
+          "code": "4",
+          "title": "Lights"
+        },
+        {
+          "code": "5",
+          "title": "Wiring"
+        },
+        {
+          "code": "6",
+          "title": "Electrical equipment"
+        },
+        {
+          "code": "7",
+          "title": "Distribution"
+        },
+        {
+          "code": "8",
+          "title": "Protection"
+        },
+        {
+          "code": "9",
+          "title": "Control"
+        }
+      ]
+    },
+    {
+      "code": "D4",
+      "title": "Electrical systems (turret), General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Generating"
+        },
+        {
+          "code": "2",
+          "title": "Batteries"
+        },
+        {
+          "code": "3",
+          "title": "Instrumentation"
+        },
+        {
+          "code": "4",
+          "title": "Lights"
+        },
+        {
+          "code": "5",
+          "title": "Wiring"
+        },
+        {
+          "code": "6",
+          "title": "Electrical equipment"
+        },
+        {
+          "code": "7",
+          "title": "Distribution"
+        },
+        {
+          "code": "8",
+          "title": "Protection"
+        },
+        {
+          "code": "9",
+          "title": "Control"
+        }
+      ]
+    }
+  ],
+  "E": [
+    {
+      "code": "E0",
+      "title": "Communications, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "E1",
+      "title": "Communication systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "UHF/SHF/EHF"
+        },
+        {
+          "code": "2",
+          "title": "VHF"
+        },
+        {
+          "code": "3",
+          "title": "HF"
+        },
+        {
+          "code": "4",
+          "title": "LF"
+        },
+        {
+          "code": "5",
+          "title": "Audio"
+        },
+        {
+          "code": "6",
+          "title": "Digital"
+        },
+        {
+          "code": "7",
+          "title": "Satellite"
+        },
+        {
+          "code": "8",
+          "title": "Optical"
+        },
+        {
+          "code": "9",
+          "title": "Ancillary"
+        }
+      ]
+    },
+    {
+      "code": "E2",
+      "title": "Identification friend/foe (iff), General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Transmitting"
+        },
+        {
+          "code": "2",
+          "title": "Receiving"
+        },
+        {
+          "code": "3",
+          "title": "Indicating"
+        }
+      ]
+    }
+  ],
+  "F": [
+    {
+      "code": "F0",
+      "title": "Navigation, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "F1",
+      "title": "Navigation systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Independent"
+        },
+        {
+          "code": "2",
+          "title": "Dependent"
+        },
+        {
+          "code": "3",
+          "title": "Computing"
+        }
+      ]
+    }
+  ],
+  "G": [
+    {
+      "code": "G0",
+      "title": "Surveillance",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "G1",
+      "title": "Surveillance systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Control"
+        },
+        {
+          "code": "2",
+          "title": "Indicating"
+        },
+        {
+          "code": "3",
+          "title": "Recording"
+        },
+        {
+          "code": "4",
+          "title": "Optical/infra-red"
+        },
+        {
+          "code": "5",
+          "title": "Laser"
+        },
+        {
+          "code": "6",
+          "title": "Radar"
+        },
+        {
+          "code": "7",
+          "title": "Magnetic"
+        },
+        {
+          "code": "8",
+          "title": "Sonar"
+        },
+        {
+          "code": "9",
+          "title": "Acoustic"
+        }
+      ]
+    },
+    {
+      "code": "G2",
+      "title": "Meteorological/atmospheric research, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Weather"
+        },
+        {
+          "code": "2",
+          "title": "Air turbulence"
+        },
+        {
+          "code": "3",
+          "title": "Pollutants"
+        },
+        {
+          "code": "4",
+          "title": "Magnetic/gravitational"
+        }
+      ]
+    }
+  ],
+  "H": [
+    {
+      "code": "H0",
+      "title": "Steering, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "H1",
+      "title": "Steering systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Rudders"
+        },
+        {
+          "code": "2",
+          "title": "Trim valves"
+        },
+        {
+          "code": "3",
+          "title": "Thrusters"
+        }
+      ]
+    }
+  ],
+  "J": [
+    {
+      "code": "J0",
+      "title": "Ventilation/heating/cooling, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "J1",
+      "title": "Ventilation/heating/cooling systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Compression"
+        },
+        {
+          "code": "2",
+          "title": "Distribution"
+        },
+        {
+          "code": "3",
+          "title": "Heating"
+        },
+        {
+          "code": "4",
+          "title": "Cooling"
+        },
+        {
+          "code": "5",
+          "title": "Temperature"
+        },
+        {
+          "code": "6",
+          "title": "Moisture/air"
+        },
+        {
+          "code": "7",
+          "title": "Liquid coolant"
+        }
+      ]
+    }
+  ],
+  "K": [
+    {
+      "code": "K0",
+      "title": "Hydraulic systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "K1",
+      "title": "Hydraulics, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Main"
+        },
+        {
+          "code": "2",
+          "title": "Auxiliary"
+        },
+        {
+          "code": "3",
+          "title": "Indicating"
+        }
+      ]
+    },
+    {
+      "code": "K2",
+      "title": "Pneumatic systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Main"
+        },
+        {
+          "code": "2",
+          "title": "Auxiliary"
+        },
+        {
+          "code": "3",
+          "title": "Indicating"
+        }
+      ]
+    }
+  ],
+  "L": [
+    {
+      "code": "L0",
+      "title": "Electronic system, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "L1",
+      "title": "Electronics, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    }
+  ],
+  "M": [
+    {
+      "code": "M0",
+      "title": "Auxiliary, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "M1",
+      "title": "Auxiliary systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    }
+  ],
+  "N": [
+    {
+      "code": "N0",
+      "title": "Survivability, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "N1",
+      "title": "Fire protection systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Detecting"
+        },
+        {
+          "code": "2",
+          "title": "Indicating"
+        },
+        {
+          "code": "3",
+          "title": "Extinguishing"
+        }
+      ]
+    },
+    {
+      "code": "N2",
+      "title": "Nuclear, biological, chemical, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Pack"
+        },
+        {
+          "code": "2",
+          "title": "Control"
+        },
+        {
+          "code": "3",
+          "title": "Pressure relief"
+        },
+        {
+          "code": "4",
+          "title": "Door assemblies"
+        },
+        {
+          "code": "5",
+          "title": "Ancillary"
+        }
+      ]
+    }
+  ],
+  "P": [
+    {
+      "code": "P0",
+      "title": "Special equipment/systems, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "P1",
+      "title": "Special to type equipment, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Structure"
+        },
+        {
+          "code": "2",
+          "title": "Electrical systems"
+        },
+        {
+          "code": "3",
+          "title": "Hydraulics"
+        },
+        {
+          "code": "4",
+          "title": "Handling equipment"
+        },
+        {
+          "code": "5",
+          "title": "Ancillary"
+        },
+        {
+          "code": "6",
+          "title": "Stowage"
+        }
+      ]
+    },
+    {
+      "code": "P2",
+      "title": "Special recovery equipment, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "P3",
+      "title": "Special fit equipment, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "P4",
+      "title": "Special purpose equipment, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    }
+  ],
+  "Q": [
+    {
+      "code": "Q0",
+      "title": "Outfit, furnishings and stowage, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "Q1",
+      "title": "Stowage, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Charge bin"
+        },
+        {
+          "code": "2",
+          "title": "Shell stowage"
+        },
+        {
+          "code": "3",
+          "title": "Ammunition"
+        },
+        {
+          "code": "4",
+          "title": "Body/cab internal"
+        },
+        {
+          "code": "5",
+          "title": "Body/cab external"
+        },
+        {
+          "code": "6",
+          "title": "Hull/frame internal"
+        },
+        {
+          "code": "7",
+          "title": "Hull/frame external"
+        },
+        {
+          "code": "8",
+          "title": "Turret internal"
+        },
+        {
+          "code": "9",
+          "title": "Turret external"
+        }
+      ]
+    },
+    {
+      "code": "Q2",
+      "title": "Complete equipment schedule (CES), General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Production ces"
+        },
+        {
+          "code": "2",
+          "title": "Service ces"
+        },
+        {
+          "code": "3",
+          "title": "Complex ces"
+        }
+      ]
+    }
+  ],
+  "R": [
+    {
+      "code": "R0",
+      "title": "Training, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "R1",
+      "title": "Training services, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Devices/accessories/aids"
+        },
+        {
+          "code": "2",
+          "title": "Equipment"
+        },
+        {
+          "code": "3",
+          "title": "Facilities"
+        }
+      ]
+    }
+  ],
+  "S": [
+    {
+      "code": "S0",
+      "title": "Repair test and support, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    },
+    {
+      "code": "S1",
+      "title": "Power pack repair facility (PPRF), General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Mobile"
+        },
+        {
+          "code": "2",
+          "title": "Fixed"
+        }
+      ]
+    },
+    {
+      "code": "S2",
+      "title": "Sighting systems repair facility, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Mobile"
+        },
+        {
+          "code": "2",
+          "title": "Fixed"
+        }
+      ]
+    },
+    {
+      "code": "S3",
+      "title": "Thermal imaging repair facility, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Mobile"
+        },
+        {
+          "code": "2",
+          "title": "Fixed"
+        }
+      ]
+    },
+    {
+      "code": "S4",
+      "title": "General purpose electronic repair facility, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        },
+        {
+          "code": "1",
+          "title": "Mobile"
+        },
+        {
+          "code": "2",
+          "title": "Fixed"
+        }
+      ]
+    },
+    {
+      "code": "S5",
+      "title": "Common support equipment, General",
+      "subSystems": [
+        {
+          "code": "0",
+          "title": "General"
+        }
+      ]
+    }
+  ]
+}

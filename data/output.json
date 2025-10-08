@@ -1,0 +1,2094 @@
+[
+  {
+    "code": "A",
+    "title": "System A - Propulsion",
+    "systems": [
+      {
+        "code": "A0",
+        "title": "Propulsion, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "A1",
+        "title": "Power pack, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Main propulsion drives, General"
+          },
+          {
+            "code": "1",
+            "title": "Propulsion nuclear"
+          },
+          {
+            "code": "2",
+            "title": "Propulsion electrical"
+          },
+          {
+            "code": "3",
+            "title": "Propulsion steam"
+          },
+          {
+            "code": "4",
+            "title": "Propulsion gas turbine"
+          },
+          {
+            "code": "5",
+            "title": "Propulsion diesel"
+          }
+        ]
+      },
+      {
+        "code": "A2",
+        "title": "Secondary propulsion drives, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Secondary propulsion drives, General"
+          }
+        ]
+      },
+      {
+        "code": "A3",
+        "title": "Emergency propulsion drives, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Emergency propulsion drives, General"
+          }
+        ]
+      },
+      {
+        "code": "A4",
+        "title": "Propulsion transmission systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Propulsion transmission systems, General"
+          },
+          {
+            "code": "1",
+            "title": "Propulsion gearing"
+          },
+          {
+            "code": "2",
+            "title": "Propulsion clutches and couplings"
+          },
+          {
+            "code": "3",
+            "title": "Propulsion shafting"
+          },
+          {
+            "code": "4",
+            "title": "Propulsion bearings"
+          },
+          {
+            "code": "5",
+            "title": "Propulsion propulsors/propellers"
+          }
+        ]
+      },
+      {
+        "code": "A5",
+        "title": "Propulsion support systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Propulsion support systems, General"
+          },
+          {
+            "code": "1",
+            "title": "Circulating and cooling systems"
+          },
+          {
+            "code": "2",
+            "title": "Uptakes and down takes"
+          },
+          {
+            "code": "3",
+            "title": "Propulsion fuel systems"
+          },
+          {
+            "code": "4",
+            "title": "Propulsion lubricating systems"
+          },
+          {
+            "code": "5",
+            "title": "Propulsion lubrication transfer and purification"
+          }
+        ]
+      },
+      {
+        "code": "A6",
+        "title": "Propulsion control systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Propulsion control systems, General"
+          },
+          {
+            "code": "1",
+            "title": "Propulsion control systems automatic"
+          },
+          {
+            "code": "2",
+            "title": "Propulsion control systems manual"
+          }
+        ]
+      },
+      {
+        "code": "A7",
+        "title": "Propulsion control systems - Alarms",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Propulsion control systems - Alarms (General)"
+          },
+          {
+            "code": "1",
+            "title": "Automatically control propulsion - Alarms"
+          },
+          {
+            "code": "5",
+            "title": "Manually control propulsion - Alarms"
+          }
+        ]
+      },
+      {
+        "code": "A8",
+        "title": "Propulsion control systems - Data logging",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Propulsion control systems - Data logging (General)"
+          },
+          {
+            "code": "1",
+            "title": "Automatically control propulsion - Data logging"
+          },
+          {
+            "code": "5",
+            "title": "Manually control propulsion - Data logging"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "B",
+    "title": "System B - Structure",
+    "systems": [
+      {
+        "code": "B0",
+        "title": "Structure, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "B1",
+        "title": "Hull - General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Hull, General"
+          },
+          {
+            "code": "1",
+            "title": "Hull fittings"
+          },
+          {
+            "code": "2",
+            "title": "Hydrofoils"
+          }
+        ]
+      },
+      {
+        "code": "B2",
+        "title": "Body/cab, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Main supporting structures, General"
+          },
+          {
+            "code": "1",
+            "title": "Transverse frames"
+          },
+          {
+            "code": "2",
+            "title": "Longitudinal frames"
+          },
+          {
+            "code": "3",
+            "title": "Superstructure"
+          }
+        ]
+      },
+      {
+        "code": "B3",
+        "title": "Special structures, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Special structures, General"
+          },
+          {
+            "code": "1",
+            "title": "Structural castings, forgings and welding"
+          },
+          {
+            "code": "2",
+            "title": "Ballistic plating, sonar domes and stacks"
+          },
+          {
+            "code": "3",
+            "title": "Special purpose closures and structures"
+          }
+        ]
+      },
+      {
+        "code": "B4",
+        "title": "Bulkheads/decks, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Bulkheads/decks, General"
+          },
+          {
+            "code": "1",
+            "title": "Watertight/non watertight bulkheads"
+          },
+          {
+            "code": "2",
+            "title": "Main decks"
+          },
+          {
+            "code": "3",
+            "title": "Floors"
+          }
+        ]
+      },
+      {
+        "code": "B5",
+        "title": "Masts, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Masts, General"
+          },
+          {
+            "code": "1",
+            "title": "Submarine masts and periscope integration"
+          },
+          {
+            "code": "2",
+            "title": "Fixed masts"
+          },
+          {
+            "code": "3",
+            "title": "Service platforms"
+          },
+          {
+            "code": "4",
+            "title": "Towers"
+          }
+        ]
+      },
+      {
+        "code": "B6",
+        "title": "Access, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Doors"
+          },
+          {
+            "code": "2",
+            "title": "Hatches"
+          },
+          {
+            "code": "3",
+            "title": "Scuttles"
+          },
+          {
+            "code": "4",
+            "title": "Covers"
+          },
+          {
+            "code": "5",
+            "title": "Portable Plates"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C",
+    "title": "System C - Armaments",
+    "systems": [
+      {
+        "code": "C0",
+        "title": "Armaments, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "C1",
+        "title": "Gun systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Gun systems, General"
+          },
+          {
+            "code": "1",
+            "title": "Gun mountings"
+          },
+          {
+            "code": "2",
+            "title": "Directors"
+          },
+          {
+            "code": "3",
+            "title": "Ancillaries"
+          },
+          {
+            "code": "4",
+            "title": "Small arms"
+          },
+          {
+            "code": "5",
+            "title": "Portable weapons"
+          }
+        ]
+      },
+      {
+        "code": "C2",
+        "title": "Guided missile systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Guided missile systems, General"
+          },
+          {
+            "code": "1",
+            "title": "Control"
+          },
+          {
+            "code": "2",
+            "title": "Aerials"
+          },
+          {
+            "code": "3",
+            "title": "Radars"
+          },
+          {
+            "code": "4",
+            "title": "Launchers"
+          },
+          {
+            "code": "5",
+            "title": "Ancillaries"
+          }
+        ]
+      },
+      {
+        "code": "C3",
+        "title": "Rocket systems and pyrotechnics, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Rocket systems and pyrotechnics, General"
+          },
+          {
+            "code": "1",
+            "title": "Signals"
+          }
+        ]
+      },
+      {
+        "code": "C4",
+        "title": "Aircraft related weapon systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Aircraft related weapon systems, General"
+          },
+          {
+            "code": "1",
+            "title": "Aircraft weapon systems"
+          },
+          {
+            "code": "2",
+            "title": "Aircraft weapon control"
+          }
+        ]
+      },
+      {
+        "code": "C5",
+        "title": "Fire control systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "Fire control systems, General"
+          },
+          {
+            "code": "1",
+            "title": "Weapon direction systems and sights"
+          },
+          {
+            "code": "2",
+            "title": "Gun fire control systems"
+          },
+          {
+            "code": "3",
+            "title": "Missile fire control systems"
+          },
+          {
+            "code": "4",
+            "title": "Underwater fire control systems"
+          }
+        ]
+      },
+      {
+        "code": "C6",
+        "title": "Torpedo systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Submarine torpedo systems"
+          },
+          {
+            "code": "2",
+            "title": "Surface launch torpedo equipment"
+          },
+          {
+            "code": "3",
+            "title": "Torpedo handling and stowage"
+          },
+          {
+            "code": "4",
+            "title": "Acoustic"
+          }
+        ]
+      },
+      {
+        "code": "C7",
+        "title": "Electronic warfare, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Active"
+          },
+          {
+            "code": "2",
+            "title": "Passive"
+          },
+          {
+            "code": "3",
+            "title": "Data processing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "D",
+    "title": "System D - Electrical system",
+    "systems": [
+      {
+        "code": "D0",
+        "title": "Electrical system, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "D1",
+        "title": "Electrical power generation, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Turbo generators and control equipment"
+          },
+          {
+            "code": "2",
+            "title": "Gas turbine generators and control equipment"
+          },
+          {
+            "code": "3",
+            "title": "Diesel generators and control equipment"
+          },
+          {
+            "code": "4",
+            "title": "Motor generators"
+          }
+        ]
+      },
+      {
+        "code": "D2",
+        "title": "Primary supply and distribution systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "D3",
+        "title": "Electrical power converted supplies, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "D4",
+        "title": "Electrical power lighting, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Cabling"
+          }
+        ]
+      },
+      {
+        "code": "D5",
+        "title": "Electrical power support systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "D6",
+        "title": "Electrical power emergency supplies, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "D7",
+        "title": "Electrical control systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "D8",
+        "title": "Batteries, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Primary batteries"
+          },
+          {
+            "code": "2",
+            "title": "Secondary batteries"
+          },
+          {
+            "code": "3",
+            "title": "Battery charging systems"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "E",
+    "title": "System E - Communications system",
+    "systems": [
+      {
+        "code": "E0",
+        "title": "Communications, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "E1",
+        "title": "SHF/EHF, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Aerials"
+          },
+          {
+            "code": "2",
+            "title": "Aerial multi-couplers and tuners"
+          },
+          {
+            "code": "3",
+            "title": "Receivers"
+          },
+          {
+            "code": "4",
+            "title": "Transmitters"
+          },
+          {
+            "code": "5",
+            "title": "Transceivers"
+          },
+          {
+            "code": "6",
+            "title": "Ancillaries"
+          }
+        ]
+      },
+      {
+        "code": "E2",
+        "title": "UHF/VHF, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Aerials"
+          },
+          {
+            "code": "2",
+            "title": "Aerial multi-couplers and tuners"
+          },
+          {
+            "code": "3",
+            "title": "Receivers"
+          },
+          {
+            "code": "4",
+            "title": "Transmitters"
+          },
+          {
+            "code": "5",
+            "title": "Transceivers"
+          },
+          {
+            "code": "6",
+            "title": "Ancillaries"
+          }
+        ]
+      },
+      {
+        "code": "E3",
+        "title": "HF/MF, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Aerials"
+          },
+          {
+            "code": "2",
+            "title": "Aerial multi-couplers and tuners"
+          },
+          {
+            "code": "3",
+            "title": "Receivers"
+          },
+          {
+            "code": "4",
+            "title": "Transmitters"
+          },
+          {
+            "code": "5",
+            "title": "Transceivers"
+          },
+          {
+            "code": "6",
+            "title": "Ancillaries"
+          }
+        ]
+      },
+      {
+        "code": "E4",
+        "title": "LF/VLF, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "LF/VLF, General"
+          },
+          {
+            "code": "1",
+            "title": "Aerials"
+          },
+          {
+            "code": "2",
+            "title": "Aerial multi-couplers and tuners"
+          },
+          {
+            "code": "4",
+            "title": "Receivers"
+          },
+          {
+            "code": "5",
+            "title": "Transmitters"
+          },
+          {
+            "code": "6",
+            "title": "Transceivers"
+          },
+          {
+            "code": "7",
+            "title": "Ancillaries"
+          }
+        ]
+      },
+      {
+        "code": "E5",
+        "title": "Audio integration, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Control outfits"
+          }
+        ]
+      },
+      {
+        "code": "E6",
+        "title": "Digital - General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Cryptographic receivers"
+          },
+          {
+            "code": "2",
+            "title": "Cryptographic transmitters"
+          },
+          {
+            "code": "3",
+            "title": "Teletype/message handling"
+          },
+          {
+            "code": "4",
+            "title": "Tele-printers"
+          },
+          {
+            "code": "5",
+            "title": "Modems"
+          },
+          {
+            "code": "6",
+            "title": "Displays"
+          }
+        ]
+      },
+      {
+        "code": "E7",
+        "title": "Internal, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Broadcasts"
+          },
+          {
+            "code": "2",
+            "title": "Inter-communication"
+          },
+          {
+            "code": "3",
+            "title": "Networks"
+          },
+          {
+            "code": "4",
+            "title": "Recreational"
+          },
+          {
+            "code": "5",
+            "title": "Alarms"
+          },
+          {
+            "code": "6",
+            "title": "Control"
+          },
+          {
+            "code": "7",
+            "title": "Telephones"
+          }
+        ]
+      },
+      {
+        "code": "E8",
+        "title": "Flight control and instrument landing systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "F",
+    "title": "System F - Navigation system",
+    "systems": [
+      {
+        "code": "F0",
+        "title": "Navigation, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "F1",
+        "title": "Independent, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Gyro compasses"
+          },
+          {
+            "code": "2",
+            "title": "Magnetic compasses"
+          },
+          {
+            "code": "3",
+            "title": "Inertial"
+          },
+          {
+            "code": "4",
+            "title": "Speed and distance"
+          },
+          {
+            "code": "5",
+            "title": "Depth"
+          },
+          {
+            "code": "6",
+            "title": "Wind speed and direction"
+          }
+        ]
+      },
+      {
+        "code": "F2",
+        "title": "Dependent, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Satellite"
+          },
+          {
+            "code": "2",
+            "title": "Radio"
+          },
+          {
+            "code": "3",
+            "title": "Radar"
+          }
+        ]
+      },
+      {
+        "code": "F3",
+        "title": "Computing, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Plotting"
+          },
+          {
+            "code": "2",
+            "title": "Data distribution"
+          },
+          {
+            "code": "3",
+            "title": "Data retransmission"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "G",
+    "title": "System G - Surveillance system",
+    "systems": [
+      {
+        "code": "G0",
+        "title": "Surveillance, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "G1",
+        "title": "Control, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Data processing"
+          },
+          {
+            "code": "2",
+            "title": "Displays"
+          }
+        ]
+      },
+      {
+        "code": "G2",
+        "title": "Radar, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Aerials"
+          },
+          {
+            "code": "2",
+            "title": "Receiver"
+          },
+          {
+            "code": "3",
+            "title": "Transmitter"
+          },
+          {
+            "code": "4",
+            "title": "Ancillaries"
+          },
+          {
+            "code": "5",
+            "title": "Distribution"
+          },
+          {
+            "code": "6",
+            "title": "Displays"
+          }
+        ]
+      },
+      {
+        "code": "G3",
+        "title": "Sonar, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Transducers"
+          },
+          {
+            "code": "2",
+            "title": "Receiver"
+          },
+          {
+            "code": "3",
+            "title": "Transmitter"
+          },
+          {
+            "code": "4",
+            "title": "Ancillaries"
+          },
+          {
+            "code": "5",
+            "title": "Distribution"
+          },
+          {
+            "code": "6",
+            "title": "Displays"
+          }
+        ]
+      },
+      {
+        "code": "G4",
+        "title": "Electromagnetic, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "ESM aerials"
+          },
+          {
+            "code": "2",
+            "title": "ESM receivers"
+          }
+        ]
+      },
+      {
+        "code": "G5",
+        "title": "Optical, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Thermal imaging"
+          },
+          {
+            "code": "2",
+            "title": "Periscopes"
+          }
+        ]
+      },
+      {
+        "code": "G6",
+        "title": "Digital, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Data highway"
+          }
+        ]
+      },
+      {
+        "code": "G7",
+        "title": "Identification systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Radar aerials"
+          },
+          {
+            "code": "2",
+            "title": "Integrators transponders"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "H",
+    "title": "System H - Steering system",
+    "systems": [
+      {
+        "code": "H0",
+        "title": "Steering, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "H1",
+        "title": "Steering systems and control, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "H2",
+        "title": "Thrusters, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "H3",
+        "title": "Stabilizing systems and control, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "H4",
+        "title": "Diving control systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "H5",
+        "title": "Hydroplanes, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "J",
+    "title": "System J - Ventilation/heating/cooling system",
+    "systems": [
+      {
+        "code": "J0",
+        "title": "Ventilation and air conditioning, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "J1",
+        "title": "Climatic control systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "J2",
+        "title": "Ventilation systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "J3",
+        "title": "Air conditioning systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Compartment heating systems"
+          }
+        ]
+      },
+      {
+        "code": "J4",
+        "title": "Oxygen generating system, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "K",
+    "title": "System K - Hydraulic system",
+    "systems": [
+      {
+        "code": "K0",
+        "title": "Hydraulic system, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "K1",
+        "title": "Main hydraulic power systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "K2",
+        "title": "Auxiliary hydraulic power systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "K3",
+        "title": "Pneumatic systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Servo air systems"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "L",
+    "title": "System L - Electronic system",
+    "systems": [
+      {
+        "code": "L0",
+        "title": "Electronic systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "L1",
+        "title": "Cathodic protection, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "L2",
+        "title": "Degaussing, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "M",
+    "title": "System M - Auxiliary system",
+    "systems": [
+      {
+        "code": "M0",
+        "title": "Auxiliary, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "M1",
+        "title": "Aircraft handling systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Aircraft handling systems servicing and stowage"
+          },
+          {
+            "code": "2",
+            "title": "Aircraft recovery support systems"
+          }
+        ]
+      },
+      {
+        "code": "M2",
+        "title": "Sea water systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Firemain and flushing systems"
+          },
+          {
+            "code": "2",
+            "title": "Sprinkler systems"
+          },
+          {
+            "code": "3",
+            "title": "Pre-wetting systems"
+          },
+          {
+            "code": "4",
+            "title": "Auxiliary sea water systems"
+          },
+          {
+            "code": "5",
+            "title": "Scruppers and deck drains"
+          },
+          {
+            "code": "6",
+            "title": "Plumbing and drainage"
+          },
+          {
+            "code": "7",
+            "title": "Drainage and ballasting systems"
+          }
+        ]
+      },
+      {
+        "code": "M3",
+        "title": "Fresh water systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Distilling plant"
+          },
+          {
+            "code": "2",
+            "title": "Auxiliary fresh water cooling"
+          },
+          {
+            "code": "3",
+            "title": "Potable water"
+          }
+        ]
+      },
+      {
+        "code": "M4",
+        "title": "Fuels and Lubricants Systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Ship fuel and fuel compensating systems"
+          },
+          {
+            "code": "2",
+            "title": "Aviation and general purpose fuels"
+          },
+          {
+            "code": "3",
+            "title": "Aviation and general purpose lubricating oil"
+          },
+          {
+            "code": "4",
+            "title": "Auxiliary lubrication systems"
+          },
+          {
+            "code": "5",
+            "title": "Special fuel and lubricants handling and storage"
+          }
+        ]
+      },
+      {
+        "code": "M5",
+        "title": "Gas systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Compressed air systems"
+          },
+          {
+            "code": "2",
+            "title": "Compressed gases"
+          },
+          {
+            "code": "3",
+            "title": "Vacuum systems"
+          }
+        ]
+      },
+      {
+        "code": "M6",
+        "title": "Cargo handling replenishment systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "RAS systems"
+          },
+          {
+            "code": "2",
+            "title": "Vertical replenishment systems"
+          },
+          {
+            "code": "3",
+            "title": "Ships stores and equipment handling systems"
+          }
+        ]
+      },
+      {
+        "code": "M7",
+        "title": "Machinery, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Engineering and functional machinery"
+          },
+          {
+            "code": "2",
+            "title": "Domestic machinery"
+          }
+        ]
+      },
+      {
+        "code": "M8",
+        "title": "Deck machinery",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Cranes"
+          },
+          {
+            "code": "2",
+            "title": "Winches"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "N",
+    "title": "System N - Survivability system",
+    "systems": [
+      {
+        "code": "N0",
+        "title": "Survivability, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "N1",
+        "title": "Damage control, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Detection systems"
+          }
+        ]
+      },
+      {
+        "code": "N2",
+        "title": "Escape facilities, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "N3",
+        "title": "Firefighting systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "N4",
+        "title": "Nuclear, biological, chemical, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "N5",
+        "title": "Salvage systems, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "N6",
+        "title": "Stability, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "P",
+    "title": "System P - Special equipment/system",
+    "systems": [
+      {
+        "code": "P0",
+        "title": "Special equipment/system, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "P1",
+        "title": "Special to type equipment, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "P2",
+        "title": "Special recovery equipment, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "P3",
+        "title": "Special fit equipment, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "P4",
+        "title": "Special purpose equipment, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "Q",
+    "title": "System Q - Outfit, Furnishings and stowage system",
+    "systems": [
+      {
+        "code": "Q0",
+        "title": "Outfit and furnishings, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "Q1",
+        "title": "Preservations and coverings, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "Q2",
+        "title": "Protective coatings, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "Q3",
+        "title": "Storerooms, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Utility space"
+          }
+        ]
+      },
+      {
+        "code": "Q4",
+        "title": "Bathrooms and toilets, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "Q5",
+        "title": "Workshops, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "Q6",
+        "title": "Laboratories, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "Q7",
+        "title": "Test areas, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "Q8",
+        "title": "Galley/pantry scullery, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "Q9",
+        "title": "Commissary, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "QA",
+        "title": "Accommodation spaces, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "QB",
+        "title": "Offices, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "QC",
+        "title": "Control centers, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "QD",
+        "title": "Machinery spaces, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "QE",
+        "title": "Medical, dental and pharmaceutical spaces, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "QF",
+        "title": "Laundry, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "R",
+    "title": "System R - Training system",
+    "systems": [
+      {
+        "code": "R0",
+        "title": "Training, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Training"
+          },
+          {
+            "code": "2",
+            "title": "Non weapon trainers and simulators"
+          },
+          {
+            "code": "3",
+            "title": "Weapon systems trainers and simulators"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "S",
+    "title": "System S - Repair test and support system",
+    "systems": [
+      {
+        "code": "S0",
+        "title": "Repair test and support, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "T",
+    "title": "System T - Management system",
+    "systems": [
+      {
+        "code": "T0",
+        "title": "Management system, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "T1",
+        "title": "Platform management system, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Operator facilities"
+          },
+          {
+            "code": "2",
+            "title": "Data processing"
+          },
+          {
+            "code": "3",
+            "title": "Consoles"
+          },
+          {
+            "code": "4",
+            "title": "Monitor"
+          },
+          {
+            "code": "5",
+            "title": "Cabinets"
+          },
+          {
+            "code": "6",
+            "title": "Maintainer"
+          },
+          {
+            "code": "7",
+            "title": "Peripheral equipment"
+          }
+        ]
+      },
+      {
+        "code": "T3",
+        "title": "Combat management and data transfer system, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          },
+          {
+            "code": "1",
+            "title": "Operator facilities"
+          },
+          {
+            "code": "2",
+            "title": "Combat management"
+          },
+          {
+            "code": "3",
+            "title": "Consoles"
+          },
+          {
+            "code": "4",
+            "title": "Data transfer"
+          },
+          {
+            "code": "5",
+            "title": "Cabinets"
+          },
+          {
+            "code": "6",
+            "title": "Maintainer facilities"
+          },
+          {
+            "code": "7",
+            "title": "Peripheral equipment"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "U",
+    "title": "System U - Meteorological and oceanography system",
+    "systems": [
+      {
+        "code": "U0",
+        "title": "Meteorological and Oceanography systems - General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "U1",
+        "title": "Meteorological systems - General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "U2",
+        "title": "Oceanography systems - General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "U3",
+        "title": "Data transmission - General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "U4",
+        "title": "Data processing - General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "U5",
+        "title": "Man-Machine Interfaces - General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      },
+      {
+        "code": "U6",
+        "title": "Data receivers, General",
+        "subSystems": [
+          {
+            "code": "0",
+            "title": "General"
+          }
+        ]
+      }
+    ]
+  }
+]

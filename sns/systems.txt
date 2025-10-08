@@ -1,0 +1,19 @@
+System A - Propulsion
+System B - Structure
+System C - Armaments
+System D - Electrical system
+System E - Communications system
+System F - Navigation system
+System G - Surveillance system
+System H - Steering system
+System J - Ventilation/heating/cooling system
+System K - Hydraulic system
+System L - Electronic system
+System M - Auxiliary system
+System N - Survivability system
+System P - Special equipment/system
+System Q - Outfit, Furnishings and stowage system
+System R - Training system
+System S - Repair test and support system
+System T - Management system
+System U - Meteorological and oceanography system

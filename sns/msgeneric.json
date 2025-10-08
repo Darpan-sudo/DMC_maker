@@ -1,0 +1,386 @@
+[
+  {
+    "code": "00",
+    "title": "Product, General",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "Product, Description"
+      },
+      {
+        "code": "1",
+        "title": "Product, General maintenance"
+      },
+      {
+        "code": "2",
+        "title": "Product, Safety"
+      },
+      {
+        "code": "3",
+        "title": "Safety and protective devices"
+      },
+      {
+        "code": "4",
+        "title": "Technical publication"
+      },
+      {
+        "code": "5",
+        "title": "Material data"
+      },
+      {
+        "code": "9",
+        "title": "Battle damage repair"
+      }
+    ]
+  },
+  {
+    "code": "04",
+    "title": "Worthiness (fit for purpose) limitations",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "General"
+      },
+      {
+        "code": "1",
+        "title": "Fatigue index calculations"
+      },
+      {
+        "code": "2",
+        "title": "Operating spectrums"
+      }
+    ]
+  },
+  {
+    "code": "05",
+    "title": "Scheduled/unscheduled maintenance",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "General"
+      },
+      {
+        "code": "1",
+        "title": "Time limits"
+      },
+      {
+        "code": "2",
+        "title": "Scheduled maintenance checks lists"
+      },
+      {
+        "code": "4",
+        "title": "Scheduled maintenance checks"
+      },
+      {
+        "code": "5",
+        "title": "Unscheduled maintenance checks"
+      },
+      {
+        "code": "6",
+        "title": "Acceptance and functional check usage"
+      },
+      {
+        "code": "8",
+        "title": "Maintenance allocation"
+      }
+    ]
+  },
+  {
+    "code": "06",
+    "title": "Dimensions and areas",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "General"
+      },
+      {
+        "code": "1",
+        "title": "Principal dimensions"
+      },
+      {
+        "code": "2",
+        "title": "Reference lines"
+      },
+      {
+        "code": "3",
+        "title": "Zones and areas"
+      },
+      {
+        "code": "4",
+        "title": "Access provisions"
+      },
+      {
+        "code": "5",
+        "title": "Master shapes"
+      }
+    ]
+  },
+  {
+    "code": "07",
+    "title": "Lifting, shoring, recovering and transporting",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "General"
+      },
+      {
+        "code": "1",
+        "title": "Jacking"
+      },
+      {
+        "code": "2",
+        "title": "Shoring"
+      },
+      {
+        "code": "3",
+        "title": "Slinging"
+      },
+      {
+        "code": "4",
+        "title": "Recovering"
+      },
+      {
+        "code": "5",
+        "title": "Transporting"
+      }
+    ]
+  },
+  {
+    "code": "08",
+    "title": "Leveling and weighing",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "General"
+      },
+      {
+        "code": "1",
+        "title": "Mass and balance"
+      },
+      {
+        "code": "2",
+        "title": "Leveling"
+      },
+      {
+        "code": "3",
+        "title": "Weighing"
+      },
+      {
+        "code": "4",
+        "title": "Mass and c.g. data"
+      },
+      {
+        "code": "5",
+        "title": "Static stability"
+      }
+    ]
+  },
+  {
+    "code": "09",
+    "title": "Handling and maneuvering",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "General"
+      },
+      {
+        "code": "1",
+        "title": "Handling"
+      },
+      {
+        "code": "2",
+        "title": "Maneuvering"
+      }
+    ]
+  },
+  {
+    "code": "10",
+    "title": "Parking, mooring, storing and return to service",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "General"
+      },
+      {
+        "code": "1",
+        "title": "Parking"
+      },
+      {
+        "code": "2",
+        "title": "Mooring"
+      },
+      {
+        "code": "3",
+        "title": "Storing"
+      },
+      {
+        "code": "4",
+        "title": "Return to Service"
+      }
+    ]
+  },
+  {
+    "code": "11",
+    "title": "Placards and markings",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "General"
+      },
+      {
+        "code": "1",
+        "title": "Exterior color schemes and markings"
+      },
+      {
+        "code": "2",
+        "title": "Exterior placards and markings"
+      },
+      {
+        "code": "3",
+        "title": "Interior placards and markings"
+      }
+    ]
+  },
+  {
+    "code": "12",
+    "title": "Servicing",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "General"
+      },
+      {
+        "code": "1",
+        "title": "Replenishing and depleting"
+      },
+      {
+        "code": "2",
+        "title": "Scheduled servicing"
+      },
+      {
+        "code": "3",
+        "title": "Unscheduled servicing"
+      }
+    ]
+  },
+  {
+    "code": "14",
+    "title": "Product loading and offloading",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "General"
+      },
+      {
+        "code": "1",
+        "title": "Support equipment"
+      },
+      {
+        "code": "2",
+        "title": "Cargo"
+      },
+      {
+        "code": "3",
+        "title": "Internal and external stores"
+      },
+      {
+        "code": "4",
+        "title": "Non-nuclear munitions"
+      },
+      {
+        "code": "5",
+        "title": "Nuclear munitions"
+      }
+    ]
+  },
+  {
+    "code": "15",
+    "title": "Crew information",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "General"
+      },
+      {
+        "code": "1",
+        "title": "Aircraft release/operating limitations"
+      },
+      {
+        "code": "2",
+        "title": "Operational characteristics"
+      },
+      {
+        "code": "3",
+        "title": "Normal procedures"
+      },
+      {
+        "code": "4",
+        "title": "Emergency procedures"
+      },
+      {
+        "code": "5",
+        "title": "Special conditions"
+      },
+      {
+        "code": "6",
+        "title": "Performance data"
+      },
+      {
+        "code": "7",
+        "title": "Role Operation/Weapon system procedures"
+      },
+      {
+        "code": "8",
+        "title": "Configuration"
+      }
+    ]
+  },
+  {
+    "code": "16",
+    "title": "Change of role",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "General"
+      },
+      {
+        "code": "1",
+        "title": "Role changes"
+      }
+    ]
+  },
+  {
+    "code": "18",
+    "title": "Vibration and noise analysis and attenuation",
+    "subSystems": [
+      {
+        "code": "0",
+        "title": "General"
+      },
+      {
+        "code": "1",
+        "title": "Vibration analysis"
+      },
+      {
+        "code": "2",
+        "title": "Noise analysis"
+      },
+      {
+        "code": "3",
+        "title": "Active attenuation/actuation"
+      },
+      {
+        "code": "4",
+        "title": "Sensing"
+      },
+      {
+        "code": "5",
+        "title": "Control/computing"
+      },
+      {
+        "code": "6",
+        "title": "Passive attenuation"
+      }
+    ]
+  }
+]
