@@ -280,7 +280,7 @@ function handleSystemSearch() {
 }
 
 
-fetch('gsv.json')
+fetch('data/output.json')
   .then(res => res.json())
   .then(data => {
     // --- MODIFIED: Store data and set up search listener ---

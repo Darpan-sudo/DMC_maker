@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+       
+    <meta charset="UTF-8" />
+        <title>DM Code Generator</title>
+       
+    <link rel="stylesheet" href="../styles/main.css">
+        <style>
+        /* --- Existing Styles --- */
+        .tree-container {
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            max-height: 300px;
+            overflow-y: auto;
+            background-color: white;
+        }
+
+        .tree-item {
+            padding: 8px 12px;
+            cursor: pointer;
+            border-bottom: 1px solid #eee;
+            user-select: none;
+        }
+
+        .tree-item:hover {
+            background-color: #f0f8ff;
+        }
+
+        .tree-item.selected {
+            background-color: #007bff;
+            color: white !important;
+            font-weight: bold;
+            border-left: 4px solid #0056b3;
+        }
+
+        .tree-item.selected * {
+            color: white !important;
+        }
+
+        .tree-item.group {
+            font-weight: bold;
+            background-color: #f8f9fa;
+            color: #495057;
+        }
+
+        .tree-item.group:hover {
+            background-color: #e9ecef;
+        }
+
+        .tree-item.system {
+            padding-left: 30px;
+        }
+
+        .tree-item.subsystem {
+            padding-left: 50px;
+        }
+
+        .expand-icon {
+            display: inline-block;
+            width: 16px;
+            margin-right: 5px;
+            text-align: center;
+            font-family: monospace;
+            font-weight: bold;
+        }
+
+        .tree-item.collapsed .expand-icon::before {
+            content: '+';
+        }
+
+        .tree-item.expanded .expand-icon::before {
+            content: '-';
+        }
+
+        .tree-item.leaf .expand-icon::before {
+            content: '•';
+            color: #6c757d;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .selected-system-display {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #d4edda;
+            border: 1px solid #c3e6cb;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .highlight {
+            background-color: yellow;
+            font-weight: bold;
+        }
+
+        /* --- NEW: Styles for the GSV Search Modal --- */
+        .gsv-results {
+            max-height: 60vh;
+            overflow-y: auto;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-top: 15px;
+        }
+
+        .gsv-result-block {
+            margin-bottom: 20px;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+
+        .gsv-results h1 {
+            font-size: 1.2em;
+            color: #0056b3;
+            margin: 0 0 10px 0;
+        }
+
+        .gsv-results h2 {
+            font-size: 1em;
+            color: #333;
+            margin: 10px 0 5px 0;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .gsv-results ul {
+            list-style-type: none;
+            padding-left: 15px;
+            margin: 0;
+        }
+
+        .gsv-results li {
+            padding: 5px 0;
+            font-size: 0.9em;
+        }
+
+        .info-message,
+        .error-message {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+        <h3>DMCode Selector</h3>
+
+    <div class="form-group">
+        <label for="jsonSelector">Select Data Source (Vehicle Type):</label>
+        <select id="jsonSelector" style="width: 100%; padding: 8px; border-radius: 4px; border: 1px solid #ccc;">
+            <option value="" disabled selected>Choose a System Definition File</option>
+            <option value="general_air_vehicles.json">Genreal Air Vehicles</option>
+            <option value="genral_surface_vehicles.json">General Surface Vehicles</option>
+            <option value="gsv.json">General Sea Vehicles</option>
+            <option value="Maintained SNS - General communications.json">Maintained SNS - General communications</option>
+            <option value="Maintained SNS - Generic.json">Maintained SNS - Generic</option>
+            <option value="maintained_sns_ordanance.json">Maintained SNS - Ordanance</option>
+            <option value="maintained_sns_support.json"> Maintained SNS - Support</option>
+        </select>
+    </div>
+        <div class="form-group">
+                <label>Model Name:</label>
+                <input id="modelInput" placeholder="Enter Model Name (e.g., S1000D)">
+            </div>
+        <div class="form-group">
+                <label>SDC:</label>
+                <input id="sdcInput" placeholder="Enter SDC (e.g., 01)">
+            </div>
+        <div class="form-group">
+                <label>System Hierarchy (Click to expand/select):</label>
+                <div class="search-container" style="margin-bottom: 5px;">
+                        <input type="search" id="system-search-input" placeholder="Search by code or title..."
+                style="width: 100%; padding: 8px; border-radius: 4px; border: 1px solid #ccc;">
+                    </div>
+                <div id="systemTree" class="tree-container">
+            <div class="info-message">Please select a data source above to load the system hierarchy.</div>
+        </div>
+                <div id="selectedSystemDisplay" class="selected-system-display" style="display: none;">
+                        Selected: <span id="selectedSystemText">None</span>
+                    </div>
+            </div>
+        <div class="form-grid">
+                <div class="form-group">
+                        <label>SubsubSystem (0–9):</label>
+                        <input id="subSubSystemInput" type="number" min="0" max="9" placeholder="0 (default)" value="0">
+                    </div>
+                <div class="form-group">
+                        <label>How many units? (0–99):</label>
+                        <input id="unitCountInput" type="number" min="0" max="99" value="0">
+                    </div>
+                <div class="form-group">
+                        <label>DCV:</label>
+                        <input id="dmvInput" placeholder="e.g., A or 1" maxlength="1">
+                    </div>
+                <div class="form-group">
+                        <label>Info Code Variant:</label>
+                        <input id="infoCodeVariantInput" placeholder="e.g., A1 or A2">
+                    </div>
+            </div>
+        <div class="form-group">
+                <label>DC Codes per Unit:</label>
+                <table id="dcTable" border="1" style="width: 100%; border-collapse: collapse;">
+                        <thead>
+                <tr style="background-color: #f0f0f0;">
+                    <th style="padding: 8px;">Unit #</th>
+                    <th style="padding: 8px;">DC Code (2 digits)</th>
+                </tr>
+            </thead>
+                        <tbody></tbody>
+                    </table>
+            </div>
+
+        <button id="openInfoModal"
+        style="background-color: #007bff; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer;">🔍
+        Browse Info Codes</button>
+        <button id="openGsvModal"
+        style="background-color: #17a2b8; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer;">📖
+        Search System Definitions</button>
+
+
+        <h3>Final DMCode(s):</h3>
+        <div id="dmCodeResult"
+        style="white-space: pre-wrap; background-color: #f8f9fa; padding: 15px; border: 1px solid #dee2e6; border-radius: 4px; font-family: monospace;">
+    </div>
+        <div id="downloadButtons" style="margin-top: 15px;"></div>
+        <button id="downloadAllBtn" disabled
+        style="background-color: #28a745; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; margin-top: 10px;">Download
+        All DM Codes</button>
+
+        <div id="infoModal" class="modal"
+        style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5);">
+                <div class="modal-content"
+            style="background-color: white; margin: 10% auto; padding: 20px; border-radius: 8px; width: 80%; max-width: 800px;">
+                        <span id="closeInfoModal" class="close"
+                style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+                        <h3>Search Info Codes</h3>
+                        <input id="infoCodeSearch" placeholder="Search code or title..."
+                style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px;">
+                        <table id="infoCodeResults" style="width: 100%; border-collapse: collapse; display: none;">
+                                <thead>
+                    <tr style="background-color: #f0f0f0;">
+                        <th style="padding: 8px; border: 1px solid #ddd;">Code</th>
+                        <th style="padding: 8px; border: 1px solid #ddd;">Type</th>
+                        <th style="padding: 8px; border: 1px solid #ddd;">Title</th>
+                    </tr>
+                </thead>
+                                <tbody></tbody>
+                            </table>
+                        <div id="selectedInfoCodeDisplay"
+                style="margin-top: 15px; padding: 10px; background-color: #d4edda; border: 1px solid #c3e6cb; border-radius: 4px; display: none;">
+            </div>
+                    </div>
+            </div>
+
+        <div id="gsvModal" class="modal"
+        style="display: none; position: fixed; z-index: 1001; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5);">
+                <div class="modal-content"
+            style="background-color: white; margin: 5% auto; padding: 20px; border-radius: 8px; width: 90%; max-width: 900px;">
+                        <span id="closeGsvModal" class="close"
+                style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+                        <h3>Search System Definitions (GSV)</h3>
+                        <input type="search" id="gsv-search-input"
+                placeholder="Search systems, subsystems, definitions..."
+                style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px;">
+                        <div id="gsv-results-container" class="gsv-results">
+                                <div class="info-message">Start typing above to search the systems.</div>
+                            </div>
+                    </div>
+            </div>
+
+       
+    <script src="lib/FileSaver.min.js"></script>
+       
+    <script src="lib/docx.min.js"></script>
+       
+    <script>window.docx = window.__DOCX__ || window.docx;</script>
+       
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- Existing Modal Logic ---
+            const infoModal = document.getElementById("infoModal");
+            const openInfoBtn = document.getElementById("openInfoModal");
+            const closeInfoBtn = document.getElementById("closeInfoModal");
+            if (infoModal) { // Renamed from 'modal' to be specific
+                openInfoBtn.addEventListener("click", () => infoModal.style.display = "block");
+                closeInfoBtn.addEventListener("click", () => infoModal.style.display = "none");
+            }
+
+            // --- NEW: Modal Logic for GSV Search ---
+            const gsvModal = document.getElementById("gsvModal");
+            const openGsvBtn = document.getElementById("openGsvModal");
+            const closeGsvBtn = document.getElementById("closeGsvModal");
+            if (gsvModal) {
+                openGsvBtn.addEventListener("click", () => gsvModal.style.display = "block");
+                closeGsvBtn.addEventListener("click", () => gsvModal.style.display = "none");
+            }
+
+            // Generic close-on-outside-click
+            window.addEventListener("click", (e) => {
+                if (e.target === infoModal) infoModal.style.display = "none";
+                if (e.target === gsvModal) gsvModal.style.display = "none";
+            });
+        });
+    </script>
+       
+    <script src="ver2.js"></script>
+       
+    <script src="gsv_search.js"></script>
+</body>
+
+</html>

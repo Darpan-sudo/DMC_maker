@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     async function loadData() {
         try {
             // Make sure this path is correct for your project structure
-            const response = await fetch('gsv.json'); 
+            const response = await fetch('general_air_vehicles.json'); 
             if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
             allSystemsData = await response.json();
             // Only search when the modal is opened and data is loaded.
