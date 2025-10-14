@@ -347,7 +347,7 @@ function handleSystemSearch() {
 
 // --- DMCode Logic (Retained) ---
 function updateResult() {
-    const subSubSystemInput = document.getElementById("subSubSystemInput");
+    // const subSubSystemInput = document.getElementById("subSubSystemInput");
     const modelInput = document.getElementById("modelInput");
     const sdcInput = document.getElementById("sdcInput");
     const dmvInput = document.getElementById("dmvInput");
@@ -356,8 +356,8 @@ function updateResult() {
     
     const model = modelInput.value.trim();
     const sdc = sdcInput.value.trim();
-    const subsub = subSubSystemInput.value.trim();
-    const subSubSystemCode = /^[0-9]$/.test(subsub) ? subsub : '0';
+//     const subsub = subSubSystemInput.value.trim();
+//     const subSubSystemCode = /^[0-9]$/.test(subsub) ? subsub : '0';
 
     if (!selectedSystemCode) {
         dmCodeResult.textContent = '';
@@ -619,7 +619,7 @@ function loadSystemData(filename) {
 document.addEventListener('DOMContentLoaded', () => {
     
     // --- Global Input Element Setup ---
-    const subSubSystemInput = document.getElementById("subSubSystemInput");
+    // const subSubSystemInput = document.getElementById("subSubSystemInput");
     const modelInput = document.getElementById("modelInput");
     const sdcInput = document.getElementById("sdcInput");
     const dmvInput = document.getElementById("dmvInput");
@@ -656,7 +656,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // 3. Setup DMCode Input listeners
-    [subSubSystemInput, modelInput, sdcInput, dmvInput, unitCountInput].forEach(el => {
+    [ modelInput, sdcInput, dmvInput, unitCountInput].forEach(el => {
         if (el) {
             el.addEventListener("change", () => {
                 updateDcTable();

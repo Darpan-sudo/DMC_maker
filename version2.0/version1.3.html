@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DM Code Generator</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles/main4.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>DM Code Generator</h1>
+      <h3>Modern Data Module Code Creation</h3>
+    </header>
+
+    <main class="content">
+
+      <div class="app-layout-grid">
+
+        <div class="layout-column">
+          
+          <div class="card">
+            <div class="form-group">
+              <label for="jsonSelector">Select Data Source (Vehicle Type):</label>
+              <select id="jsonSelector">
+                <option value="" disabled selected>Choose a System Definition File</option>
+                <option value="general_air_vehicles.json">General Air Vehicles</option>
+                <option value="genral_surface_vehicles.json">General Surface Vehicles</option>
+                <option value="gsv.json">General Sea Vehicles</option>
+                <option value="Maintained SNS - General communications.json">Maintained SNS - General Communications</option>
+                <option value="Maintained SNS - Generic.json">Maintained SNS - Generic</option>
+                <option value="maintained_sns_ordanance.json">Maintained SNS - Ordnance</option>
+                <option value="maintained_sns_support.json">Maintained SNS - Support</option>
+              </select>
+            </div>
+          </div>
+    
+          <div class="card">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="modelInput">Model Name (DMC):</label>
+                <input id="modelInput" type="text" placeholder="Enter Model Name" />
+              </div>
+              <div class="form-group">
+                <label for="sdcInput">SDC:</label>
+                <input id="sdcInput" type="text" placeholder="Enter SDC" />
+              </div>
+            </div>
+          </div>
+    
+          <div class="card">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="unitCountInput">How many units? (0–99):</label>
+                <input id="unitCountInput" type="number" min="0" max="99" value="0" />
+              </div>
+              <div class="form-group">
+                <label for="dmvInput">DCV:</label>
+                <input id="dmvInput" type="text" placeholder="e.g., A or 1" maxlength="1" />
+              </div>
+              <div class="form-group">
+                <label for="infoCodeVariantInput">Info Code Variant:</label>
+                <input id="infoCodeVariantInput" type="text" placeholder="Type variant (e.g., A1)" />
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="form-group">
+                <label>DC Codes per Unit:</label>
+                <table id="dcTable">
+                  <thead>
+                    <tr>
+                      <th>Unit #</th>
+                      <th>DC Code (2 digits)</th>
+                    </tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+          </div>
+
+        </div> <div class="layout-column">
+
+            <div class="card full-height-card">
+                <div class="form-group browser-section">
+                    <label for="system-search-input">System Hierarchy (Click to expand/select):</label>
+                    <input type="search" id="system-search-input" placeholder="Search by code or title..." />
+                    <div id="systemTree" class="tree-container">
+                        <div class="info-message">Please select a data source.</div>
+                    </div>
+                    <div id="selectedSystemDisplay" class="selected-system-display" style="display: none;">
+                        Selected: <span id="selectedSystemText">None</span>
+                    </div>
+                </div>
+
+                <div class="form-group browser-section">
+                    <label for="infoCodeSearch">Browse & Select Base Info Code:</label>
+                    <input type="search" id="infoCodeSearch" placeholder="Search by code, type, or title..." />
+                    <div id="infoCodeBrowserContainer" class="tree-container">
+                        <table id="infoCodeResults">
+                        <thead>
+                            <tr>
+                            <th>Code</th>
+                            <th>Type</th>
+                            <th>Title</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                        </table>
+                    </div>
+                    <div id="selectedInfoCodeDisplay" class="selected-info-code" style="display: none;"></div>
+                </div>
+            </div>
+
+        </div> </div> <div class="card">
+        <h3>Final DMCode(s):</h3>
+        <div id="dmCodeResult" class="result-box"></div>
+        <div id="downloadButtons"></div>
+        <button id="downloadAllBtn" class="btn-success" disabled>Download All DM Codes</button>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="lib/FileSaver.min.js"></script>
+  <script src="lib/docx.min.js"></script>
+  <script src="ver3.js"></script>
+</body>
+</html>
